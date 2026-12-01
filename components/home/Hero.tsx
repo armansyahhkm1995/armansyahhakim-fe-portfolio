@@ -3,10 +3,10 @@
 import { motion } from "motion/react";
 
 const lines = [
-  "Designing clarity",
-  "for complex, data-heavy,",
-  "and mission-critical",
-  "products.",
+  "I turn complex",
+  "business challenges",
+  "into practical digital",
+  "solutions.",
 ];
 
 const cvUrl =
@@ -57,11 +57,8 @@ export function Hero() {
             className="mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
             <p>
-              I help enterprise organizations transform convoluted datasets, industrial telemetry,
-              and high-stakes operational workflows into intuitive, high-adoption software systems.
-            </p>
-            <p className="mt-3 text-foreground/90 font-medium text-sm sm:text-base">
-              Evidence-driven research, systems thinking, and measurable product decisions.
+              Combining business understanding, product thinking, and engineering to create
+              solutions that improve how businesses work.
             </p>
           </motion.div>
 

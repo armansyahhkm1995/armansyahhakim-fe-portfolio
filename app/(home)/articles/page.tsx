@@ -67,7 +67,7 @@ export default async function ArticlesPage() {
           </div>
 
           {/* Page Header */}
-          <div className="mb-14 flex flex-col justify-between gap-6 md:mb-16 md:flex-row md:items-end">
+          <div className="mb-14 md:mb-16">
             <div>
               <span className="font-mono text-[0.7rem] tracking-[0.28em] text-muted-foreground uppercase">
                 Writing &amp; Essays · {articles.length}{" "}
@@ -82,21 +82,6 @@ export default async function ArticlesPage() {
                 thoughtful systems design.
               </p>
             </div>
-
-            <a
-              href={MEDIUM_PROFILE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex w-fit min-h-[44px] items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-medium text-foreground transition-colors hover:bg-secondary"
-            >
-              <span>Follow on Medium</span>
-              <span
-                className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                aria-hidden="true"
-              >
-                ↗
-              </span>
-            </a>
           </div>
 
           {/* Articles Grid */}

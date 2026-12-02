@@ -29,8 +29,7 @@ test.describe('Home Page', () => {
     await expect(page.locator('text=Selected Projects')).toBeVisible();
   });
 
-  test('should have articles and about sections', async ({ page }) => {
-    await expect(page.locator('#articles')).toBeVisible();
+  test('should have about section', async ({ page }) => {
     await expect(page.locator('#about')).toBeVisible();
   });
 

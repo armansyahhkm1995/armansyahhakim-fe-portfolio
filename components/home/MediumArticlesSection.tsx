@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 
 import { MEDIUM_PROFILE_URL, type MediumArticle } from "@/content/medium";
 
@@ -121,12 +122,12 @@ function FeaturedArticleCard({
       {/* Thumbnail */}
       <div className="relative aspect-[16/10] w-full overflow-hidden bg-secondary md:col-span-5 md:aspect-auto md:min-h-[320px]">
         {article.thumbnail ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
+          <Image
             src={article.thumbnail}
             alt={article.title}
-            loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+            fill
+            sizes="(max-width: 768px) 100vw, 45vw"
+            className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center font-mono text-xs uppercase tracking-widest text-muted-foreground">
@@ -208,12 +209,12 @@ function GridArticleCard({
         {/* Thumbnail */}
         <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-secondary">
           {article.thumbnail ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
+            <Image
               src={article.thumbnail}
               alt={article.title}
-              loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 420px"
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center font-mono text-xs uppercase tracking-widest text-muted-foreground">

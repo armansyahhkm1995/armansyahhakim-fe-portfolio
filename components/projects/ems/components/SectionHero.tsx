@@ -75,7 +75,7 @@ export default function SectionHero() {
         {/* Hero video */}
         <figure className="mt-8 md:mt-12 lg:mt-14">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-black">
-            <video
+            <video preload="metadata"
               src="/videos/ems/ems_workflow_hero.mp4"
               autoPlay
               loop

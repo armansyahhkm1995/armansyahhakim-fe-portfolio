@@ -117,8 +117,7 @@ const OUTPUT_MODULES: OutputModule[] = [
       "Instant error feedback alerting users when attempting out-of-order mechanical operations.",
     ],
     primaryVideo: "/videos/vts/vts_training_hero.mp4",
-    primaryImage:
-      "/images/vts/Simulation - fullscreen - outline & label state - outline & label active.webp",
+    primaryImage: "/images/vts/simulation-fullscreen-active.webp",
     primaryAlt: "Interactive 3D Player showing mechanical inspection with active outline and label state",
   },
 ];
@@ -242,7 +241,7 @@ export default function SectionOutput() {
               ) : (
                 module.primaryVideo ? (
                   <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg)] shadow-sm">
-                    <video
+                    <video preload="metadata"
                       autoPlay
                       loop
                       muted

@@ -15,13 +15,19 @@ function getGitLastModified(filePath: string): Date {
   }
 }
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "https://armansyahhakim.com");
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const projects = getProjects();
 
   const projectUrls = projects.map((project) => {
     const contentFile = `content/projects/${project.slug}.ts`;
     return {
-      url: `/projects/${project.slug}`,
+      url: `${siteUrl}/projects/${project.slug}`,
       lastModified: getGitLastModified(contentFile),
       changeFrequency: "monthly" as const,
       priority: 0.8,
@@ -32,12 +38,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: "/",
+      url: `${siteUrl}/`,
       lastModified: homeLastModified,
       changeFrequency: "monthly",
       priority: 1,
     },
-
+    {
+      url: `${siteUrl}/projects`,
+      lastModified: homeLastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
     ...projectUrls,
   ];
 }

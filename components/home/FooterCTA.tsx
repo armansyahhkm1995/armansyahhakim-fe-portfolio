@@ -4,8 +4,7 @@ import { motion } from "motion/react";
 
 const lines = ["The next transformation", "starts with one conversation."];
 
-const cvUrl =
-  "https://drive.google.com/file/d/1ta5En5luBRhmiVAf0zeGCIJxGY9VGrSr/view?usp=sharing";
+const cvUrl = "/Armansyah-Hakim-Resume.pdf";
 const email = "armansyahhakim263@gmail.com";
 const linkedinUrl = "https://www.linkedin.com/in/armansyah-hakim-7422bab5/";
 const whatsappUrl =
@@ -46,7 +45,7 @@ export function FooterCTA() {
         </h2>
 
         <p className="mt-6 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
-          Available for Senior Product Designer, Systems Lead positions, and high-impact
+          Available for Lead Product Designer, Systems Lead positions, and high-impact
           product strategy contracts. Open to international remote &amp; hybrid teams.
         </p>
 

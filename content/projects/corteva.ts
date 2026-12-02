@@ -6,7 +6,7 @@ export const cortevaProject = {
   seoDescription:
     "A case study on designing an agricultural learning ecosystem for Corteva Agriscience, helping farmers better understand and trust agricultural innovation.",
   year: "2025",
-  role: "Product Designer",
+  role: "Lead Product Designer",
   discipline: "Product Design",
   ogImage: "/images/corteva/SectionContext - Rice field.webp",
 };

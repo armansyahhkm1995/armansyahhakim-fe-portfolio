@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { FooterCTA } from "@/components/home/FooterCTA";
 
 type CaseStudyCSSVariables = CSSProperties & {
   "--cs-color-bg": string;
@@ -31,7 +32,7 @@ export function CaseStudyLayout({
   children,
 }: CaseStudyLayoutProps) {
   return (
-    <main
+    <div
       className="
         w-full
         overflow-x-hidden
@@ -44,7 +45,10 @@ export function CaseStudyLayout({
     >
       {navigation}
       {children}
-    </main>
+      <div className="home">
+        <FooterCTA />
+      </div>
+    </div>
   );
 }
 
@@ -54,7 +58,7 @@ export const DEFAULT_CASE_STUDY_VARIABLES: CaseStudyCSSVariables = {
   "--cs-color-bg-alt": "#faf8f5",
   "--cs-color-text-primary": "#141414",
   "--cs-color-text-secondary": "#4a4a4a",
-  "--cs-color-text-muted": "#8e8a82",
+  "--cs-color-text-muted": "#635f58",
   "--cs-color-accent": "#4b5945",
   "--cs-color-border": "#e2ddd5",
   "--cs-color-border-light": "#d5d0c8",

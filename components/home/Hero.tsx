@@ -9,8 +9,7 @@ const lines = [
   "solutions.",
 ];
 
-const cvUrl =
-  "https://drive.google.com/file/d/1ta5En5luBRhmiVAf0zeGCIJxGY9VGrSr/view?usp=sharing";
+const cvUrl = "/Armansyah-Hakim-Resume.pdf";
 
 export function Hero() {
   return (
@@ -25,42 +24,22 @@ export function Hero() {
             id="hero-heading"
             className="font-display text-[2.75rem] leading-[1.04] sm:text-[4.25rem] lg:text-[5.5rem] xl:text-[6.5rem]"
           >
-            {lines.map((line, index) => (
+            {lines.map((line) => (
               <span
                 key={line}
-                className="block overflow-hidden pb-[0.2em] -mb-[0.2em]"
+                className="block pb-[0.2em] -mb-[0.2em]"
               >
-                <motion.span
-                  className="block"
-                  initial={{ y: "115%" }}
-                  animate={{ y: 0 }}
-                  transition={{
-                    duration: 1,
-                    delay: 0.1 + index * 0.08,
-                    ease: [0.16, 1, 0.3, 1],
-                  }}
-                >
-                  {line}
-                </motion.span>
+                <span className="block">{line}</span>
               </span>
             ))}
           </h1>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{
-              duration: 0.9,
-              delay: 0.55,
-              ease: [0.16, 1, 0.3, 1],
-            }}
-            className="mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg"
-          >
+          <div className="mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             <p>
               Combining business understanding, product thinking, and engineering to create
               solutions that improve how businesses work.
             </p>
-          </motion.div>
+          </div>
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}

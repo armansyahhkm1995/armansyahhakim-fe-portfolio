@@ -6,7 +6,7 @@ export const amaseProject = {
   seoDescription:
     "A UX case study on redesigning Amase, a social support platform that helps Persons with In-Prison Experience (PIEs) discover relevant support, opportunities, activities, and mentoring.",
   year: "2025",
-  role: "Product Designer",
+  role: "Lead Product Designer",
   discipline: "Product Design",
   ogImage: "/images/amase/Redesigned home dashboard.webp",
 };

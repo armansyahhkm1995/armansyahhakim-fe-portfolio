@@ -123,7 +123,7 @@ export default function SectionMechanism() {
 
                 {/* Micro-interaction Video Clip */}
                 <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-[var(--cs-color-bg-secondary)] border border-[var(--cs-color-border)] my-1">
-                  <video
+                  <video preload="metadata"
                     autoPlay
                     loop
                     muted

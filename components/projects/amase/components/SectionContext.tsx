@@ -16,7 +16,7 @@ const EXISTING_SCREENS = [
     title: "Support Categories",
     description:
       "Browse by category (mental, employment, counseling, networking, etc).",
-    src: "/images/amase/Support Categories - Browse by category (mental, employment, counseling, networking, etc).webp",
+    src: "/images/amase/support-categories.webp",
     alt: "Existing ACTS support categories",
   },
   {

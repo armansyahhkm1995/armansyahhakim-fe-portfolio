@@ -6,7 +6,7 @@ export const vtsProject = {
   seoDescription:
     "A UX case study on designing VTS Workbench and Maintenance Training, a simplified 3D authoring workflow for configuring, exporting, and operating interactive training content.",
   year: "2026",
-  role: "Product Designer",
+  role: "Lead Product Designer",
   discipline: "Product Design",
   ogImage: "/images/vts/Hero.webp",
 };

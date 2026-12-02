@@ -67,7 +67,7 @@ export default function SectionFriction() {
                 <div key={item.step} className="flex items-start gap-3 rounded-xl bg-[var(--cs-color-bg)] p-3.5 border border-[var(--cs-color-border)]">
                   <span className="font-mono text-xs font-bold text-[var(--cs-color-text-muted)]">{item.step}</span>
                   <div>
-                    <h4 className="font-[var(--cs-font-sans)] text-xs font-bold text-[var(--cs-color-text-primary)]">{item.action}</h4>
+                    <h3 className="font-[var(--cs-font-sans)] text-xs font-bold text-[var(--cs-color-text-primary)]">{item.action}</h3>
                     <p className="font-[var(--cs-font-sans)] text-xs text-[var(--cs-color-text-secondary)] mt-0.5">{item.detail}</p>
                   </div>
                 </div>
@@ -91,7 +91,7 @@ export default function SectionFriction() {
                 <div key={item.step} className="flex items-start gap-3 rounded-xl bg-[var(--cs-color-bg)] p-3.5 border border-[var(--cs-color-border)]">
                   <span className="font-mono text-xs font-bold text-[var(--cs-color-accent)]">{item.step}</span>
                   <div>
-                    <h4 className="font-[var(--cs-font-sans)] text-xs font-bold text-[var(--cs-color-text-primary)]">{item.action}</h4>
+                    <h3 className="font-[var(--cs-font-sans)] text-xs font-bold text-[var(--cs-color-text-primary)]">{item.action}</h3>
                     <p className="font-[var(--cs-font-sans)] text-xs text-[var(--cs-color-text-secondary)] mt-0.5">{item.detail}</p>
                   </div>
                 </div>

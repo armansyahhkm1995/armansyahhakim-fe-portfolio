@@ -23,8 +23,7 @@ const SYSTEM_VIEWS = [
     title: "Interactive 3D Simulation Player (Runtime)",
     status: "green",
     video: "/videos/vts/vts_training_hero.mp4",
-    image:
-      "/images/vts/Simulation - fullscreen - outline & label state - outline & label active.webp",
+    image: "/images/vts/simulation-fullscreen-active.webp",
     alt: "Interactive 3D Player interface showing full-screen 3D model inspection and procedural steps",
     description: "Distraction-free runtime with spatial camera controls, emission outlines, and automated step verification for interactive 3D model inspection.",
   },
@@ -154,7 +153,7 @@ export default function SectionHero() {
                 className="flex flex-col gap-3 rounded-xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg)] p-4 shadow-sm"
               >
                 <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-[var(--cs-color-bg-secondary)] border border-[var(--cs-color-border)]">
-                  <video
+                  <video preload="metadata"
                     autoPlay
                     loop
                     muted

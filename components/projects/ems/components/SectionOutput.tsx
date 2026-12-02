@@ -95,7 +95,7 @@ function InterfaceModuleCard({ ui }: { ui: InterfaceCard }) {
       {/* Video Display */}
       <div className="flex flex-col gap-2">
         <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-black shadow-sm">
-          <video
+          <video preload="metadata"
             src={ui.videoSrc}
             autoPlay
             loop

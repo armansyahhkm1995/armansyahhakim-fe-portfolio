@@ -8,19 +8,15 @@ const nextConfig = {
     // Dev: also needs 'unsafe-eval' for React debugging + WebSocket for HMR
     // Clarity: allow all clarity.ms subdomains (scripts, www, b, p, etc.)
     // YouTube: allow embedding videos
-    // Plerdy: allow plerdy.com for analytics (requires unsafe-eval)
-    // Other directives remain strict
     const csp = [
       "default-src 'self'",
-      // Plerdy requires unsafe-eval for eval() usage
-      `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.clarity.ms https://a.plerdy.com`,
+      `script-src 'self' 'unsafe-inline' ${isDev ? "'unsafe-eval'" : ""} https://*.clarity.ms`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: https:",
       "font-src 'self' data:",
       // Dev: allow WebSocket for HMR (ws://localhost:3000)
       // Clarity: allow all clarity.ms subdomains for connect
-      // Plerdy: allow plerdy.com for data collection
-      `connect-src 'self' ${isDev ? "ws://localhost:3000" : ""} https://*.clarity.ms https://*.plerdy.com`,
+      `connect-src 'self' ${isDev ? "ws://localhost:3000" : ""} https://*.clarity.ms`,
       // Allow YouTube embeds
       "frame-src 'self' https://www.youtube.com https://youtube.com",
       "frame-ancestors 'none'",
@@ -69,7 +65,16 @@ const nextConfig = {
   // Image optimization config (PERF-001 preparation)
   images: {
     formats: ['image/avif', 'image/webp'],
-    remotePatterns: [],
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'cdn-images-1.medium.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'miro.medium.com',
+      },
+    ],
   },
 };
 

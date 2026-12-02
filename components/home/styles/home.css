@@ -19,7 +19,7 @@
   --home-secondary-foreground: var(--home-ink);
 
   --home-muted: var(--home-sand);
-  --home-muted-foreground: oklch(0.55 0.012 75);
+  --home-muted-foreground: oklch(0.49 0.012 75);
 
   --home-accent: var(--home-moss);
   --home-accent-foreground: var(--home-paper);

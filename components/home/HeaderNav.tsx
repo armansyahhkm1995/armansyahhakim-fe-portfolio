@@ -10,8 +10,7 @@ const navLinks = [
   { href: "#contact", label: "Contact" },
 ];
 
-const cvUrl =
-  "https://drive.google.com/file/d/1ta5En5luBRhmiVAf0zeGCIJxGY9VGrSr/view?usp=sharing";
+const cvUrl = "/Armansyah-Hakim-Resume.pdf";
 
 export function HeaderNav() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -52,8 +51,8 @@ export function HeaderNav() {
             href={cvUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-85"
-            aria-label="View Resume / Curriculum Vitae in new tab"
+            className="group inline-flex min-h-[44px] items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-85"
+            aria-label="Resume / CV (opens in new tab)"
           >
             <span>Resume / CV</span>
             <span
@@ -68,7 +67,7 @@ export function HeaderNav() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="flex size-9 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-muted md:hidden"
+            className="flex size-11 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-muted md:hidden"
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           >

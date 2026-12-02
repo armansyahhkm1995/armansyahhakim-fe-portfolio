@@ -14,13 +14,13 @@ export default async function HomePage() {
   const articles = await getMediumArticles(6);
 
   return (
-    <div className="home">
+    <>
       <HeaderNav />
       <Hero />
       <TransformationList />
       <MediumArticlesSection articles={articles} />
       <AboutSection />
       <FooterCTA />
-    </div>
+    </>
   );
 }

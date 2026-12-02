@@ -16,7 +16,7 @@ const LEGACY_FAILURES = [
   {
     title: "Surveillance Anxiety",
     desc: "Users hesitated to search for substance recovery or psychiatric counseling out of fear that search queries would be reported to probation officers.",
-    src: "/images/amase/Support Categories - Browse by category (mental, employment, counseling, networking, etc).webp",
+    src: "/images/amase/support-categories.webp",
     alt: "Legacy category browser showing raw institutional labels",
   },
 ];

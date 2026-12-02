@@ -57,13 +57,14 @@ const workSans = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Armansyah Hakim — Product Designer",
+    default: "Armansyah Hakim — Lead Product Designer",
     template: "%s — Armansyah Hakim",
   },
   description:
-    "Product Designer specializing in systems thinking, UX research, and complex problem transformation. Explore complete design case studies with measurable behavioral impact.",
+    "Lead Product Designer specializing in systems thinking, UX research, and complex problem transformation. Explore complete design case studies with measurable behavioral impact.",
   keywords: [
     "Armansyah Hakim",
+    "Lead Product Designer",
     "Product Designer",
     "Systems Thinking",
     "UX Research",
@@ -82,24 +83,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    siteName: "Armansyah Hakim — Product Designer",
-    title: "Armansyah Hakim — Product Designer",
+    siteName: "Armansyah Hakim — Lead Product Designer",
+    title: "Armansyah Hakim — Lead Product Designer",
     description:
-      "Product Designer specializing in systems thinking, UX research, and complex problem transformation. Explore complete design case studies with measurable behavioral impact.",
+      "Lead Product Designer specializing in systems thinking, UX research, and complex problem transformation. Explore complete design case studies with measurable behavioral impact.",
     images: [
       {
         url: "/images/corteva/SectionHero - Corteva and farmer photo session.webp",
         width: 1200,
         height: 630,
-        alt: "Armansyah Hakim — Product Designer Portfolio",
+        alt: "Armansyah Hakim — Lead Product Designer Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Armansyah Hakim — Product Designer",
+    title: "Armansyah Hakim — Lead Product Designer",
     description:
-      "Product Designer specializing in systems thinking, UX research, and complex problem transformation. Explore complete design case studies with measurable behavioral impact.",
+      "Lead Product Designer specializing in systems thinking, UX research, and complex problem transformation. Explore complete design case studies with measurable behavioral impact.",
     images: ["/images/corteva/SectionHero - Corteva and farmer photo session.webp"],
   },
   robots: {
@@ -142,14 +143,6 @@ export default function RootLayout({
         <Script
           id="microsoft-clarity"
           src="/clarity.js"
-          strategy="lazyOnload"
-        />
-
-        {/* Plerdy Analytics - separate file for separation of concerns */}
-        {/* strategy="lazyOnload" - loads after page load */}
-        <Script
-          id="plerdy-analytics"
-          src="/plerdy.js"
           strategy="lazyOnload"
         />
       </body>

@@ -165,7 +165,6 @@ export default function StickyNavigation() {
 
         <Link
           href="/"
-          aria-label="Back to home"
           className="
           group
           flex
@@ -263,8 +262,8 @@ export default function StickyNavigation() {
           aria-controls="case-study-mobile-navigation"
           className="
             flex
-            h-6
-            w-6
+            h-11
+            w-11
             flex-col
             items-center
             justify-center

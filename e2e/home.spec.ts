@@ -9,7 +9,7 @@ test.describe('Home Page', () => {
   test('should load home page with hero section', async ({ page }) => {
     await expect(page.locator('header')).toBeVisible();
     await expect(page.locator('h1')).toBeVisible();
-    await expect(page.locator('text=I design experiences')).toBeVisible();
+    await expect(page.locator('text=I turn complex')).toBeVisible();
   });
 
   test('should have skip to main content link', async ({ page }) => {
@@ -17,29 +17,21 @@ test.describe('Home Page', () => {
     await expect(skipLink).toBeVisible();
   });
 
-  test('Hero CTA "Explore Transformations" scrolls to transformations section', async ({ page }) => {
-    const cta = page.locator('a[href="#transformations"]');
+  test('Hero CTA "Explore Case Studies" scrolls to transformations section', async ({ page }) => {
+    const cta = page.locator('a[href="#transformations"]').first();
     await expect(cta).toBeVisible();
     await cta.click();
     await expect(page.locator('#transformations')).toBeInViewport();
   });
 
-  test('Hero CTA "My Design Philosophy" scrolls to philosophy section', async ({ page }) => {
-    const cta = page.locator('a[href="#philosophy"]');
-    await expect(cta).toBeVisible();
-    await cta.click();
-    await expect(page.locator('#philosophy')).toBeInViewport();
-  });
-
-  test('should have transformation list section', async ({ page }) => {
+  test('should have selected projects section', async ({ page }) => {
     await expect(page.locator('#transformations')).toBeVisible();
-    await expect(page.locator('text=Transformation Library')).toBeVisible();
+    await expect(page.locator('text=Selected Projects')).toBeVisible();
   });
 
-  test('should have design philosophy section', async ({ page }) => {
-    await expect(page.locator('#philosophy')).toBeVisible();
-    // The section heading has the text
-    await expect(page.locator('#philosophy').locator('text=Design Philosophy')).toBeVisible();
+  test('should have articles and about sections', async ({ page }) => {
+    await expect(page.locator('#articles')).toBeVisible();
+    await expect(page.locator('#about')).toBeVisible();
   });
 
   test('should have project cards in transformation list', async ({ page }) => {

@@ -4,10 +4,10 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navLinks = [
-  { href: "#transformations", label: "Projects" },
-  { href: "#articles", label: "Articles" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#transformations", label: "Projects" },
+  { href: "/articles", label: "Articles" },
+  { href: "/#about", label: "About" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 const cvUrl = "/Armansyah-Hakim-Resume.pdf";
@@ -35,13 +35,13 @@ export function HeaderNav() {
           className="hidden items-center gap-8 md:flex"
         >
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
-              className="text-xs tracking-[0.1em] text-muted-foreground transition-colors hover:text-foreground"
+              className="py-2 text-xs tracking-[0.1em] text-muted-foreground transition-colors hover:text-foreground"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -86,14 +86,14 @@ export function HeaderNav() {
         >
           <div className="flex flex-col gap-4">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-1 text-sm tracking-[0.08em] text-muted-foreground transition-colors hover:text-foreground"
+                className="py-2 text-sm tracking-[0.08em] text-muted-foreground transition-colors hover:text-foreground"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </div>
         </nav>

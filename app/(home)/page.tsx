@@ -11,7 +11,7 @@ import { getMediumArticles } from "@/content/medium";
 export const revalidate = 3600;
 
 export default async function HomePage() {
-  const articles = await getMediumArticles(6);
+  const articles = await getMediumArticles(3);
 
   return (
     <>

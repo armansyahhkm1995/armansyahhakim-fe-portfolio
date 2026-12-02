@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import Image from "next/image";
+import Link from "next/link";
 
 import { MEDIUM_PROFILE_URL, type MediumArticle } from "@/content/medium";
 
@@ -70,20 +71,18 @@ export function MediumArticlesSection({ articles }: MediumArticlesSectionProps) 
             </p>
           </div>
 
-          <a
-            href={MEDIUM_PROFILE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex w-fit items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--home-accent)]"
+          <Link
+            href="/articles"
+            className="group inline-flex w-fit min-h-[44px] items-center gap-2 rounded-full border border-border px-5 py-2.5 text-xs font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--home-accent)]"
           >
-            <span>All articles on Medium</span>
+            <span>View all articles</span>
             <span
-              className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              className="transition-transform duration-300 group-hover:translate-x-0.5"
               aria-hidden="true"
             >
-              ↗
+              →
             </span>
-          </a>
+          </Link>
         </motion.div>
 
         {/* Adaptive Article Layout: Single Split Showcase vs Multi-Article Grid */}
@@ -183,7 +182,7 @@ function FeaturedArticleCard({
   );
 }
 
-function GridArticleCard({
+export function GridArticleCard({
   article,
   index,
 }: {

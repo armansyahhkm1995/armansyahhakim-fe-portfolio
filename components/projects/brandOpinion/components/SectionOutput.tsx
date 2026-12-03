@@ -2,7 +2,7 @@
 
 const SURFACES = [
   {
-    code: "SURFACE 01 · EXECUTIVE SUMMARY (SMA-59)",
+    code: "SURFACE 01 · EXECUTIVE SUMMARY",
     title: "Read-only reputation pulse without crawler noise",
     argument:
       "Executives do not debug boolean queries. This surface isolates total post volume, negative-sentiment spikes, top issues, and 1-click PDF export so leadership can brief stakeholders in under 60 seconds.",
@@ -11,7 +11,7 @@ const SURFACES = [
     poster: "/images/brandOpinion/surface_01_executive.webp",
   },
   {
-    code: "SURFACE 02 · ISSUE & BOOLEAN QUERY TESTER (SMA-10 / SMA-11)",
+    code: "SURFACE 02 · ISSUE & BOOLEAN QUERY TESTER",
     title: "Validating signal precision before spending crawl cycles",
     argument:
       "Analysts combine AND / OR / NOT operators with exact-phrase matching and preview estimated volume + sample threads before saving—eliminating off-topic ingestion at the source.",
@@ -20,7 +20,7 @@ const SURFACES = [
     poster: "/images/brandOpinion/surface_02_boolean_query.webp",
   },
   {
-    code: "SURFACE 03 · POST DETAIL & SENTIMENT OVERRIDE (SMA-45 / SMA-56)",
+    code: "SURFACE 03 · POST DETAIL & SENTIMENT OVERRIDE",
     title: "Correcting Indonesian sarcasm with an auditable trail",
     argument:
       "When automated NLP misreads sarcasm or regional slang, Analysts inspect the original post, engagement metrics, and source link, then override the label—logging every correction for model tuning.",
@@ -29,7 +29,7 @@ const SURFACES = [
     poster: "/images/brandOpinion/surface_03_sentiment_override.webp",
   },
   {
-    code: "SURFACE 04 · CRAWLER HEALTH & AUDIT LOG (SMA-04 / SMA-24)",
+    code: "SURFACE 04 · CRAWLER HEALTH & AUDIT LOG",
     title: "Operational accountability across scheduled workers",
     argument:
       "Tracks per-platform crawl schedules (15m / 30m / 1h), automatic retries on failure, and immutable audit logs covering issue edits, sentiment overrides, and data exports.",

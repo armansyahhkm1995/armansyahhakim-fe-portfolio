@@ -9,11 +9,9 @@ const METADATA = [
   ["Status", "Concept & Live 3-Role Interactive Prototype (2026–2027 Roadmap)"],
 ] as const;
 
-const DEMO_ACCOUNTS = [
-  { role: "Admin", email: "admin@brandopinion.com", password: "password123", access: "Users, crawlers, per-issue scoping, & audit logs" },
-  { role: "Analyst", email: "analyst@brandopinion.com", password: "password123", access: "Boolean queries, sentiment override, & Excel/PDF export" },
-  { role: "Executive", email: "executive@brandopinion.com", password: "password123", access: "Read-only KPI summary, top issues, & executive PDF" },
-] as const;
+const email = "armansyahhakim263@gmail.com";
+const whatsappUrl =
+  "https://wa.me/6285974785490?text=Hello%20Arman%2C%20I%20would%20like%20to%20request%20access%20to%20the%20Brand%20Opinion%20prototype.";
 
 const lines = [
   "Brand Opinion:",
@@ -130,41 +128,29 @@ export default function SectionHero() {
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                03 / Live Interactive Proof
+                03 / Interactive Access
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Test the sanitized working prototype directly across all three permission tiers
-                below—no static Figma mockups required.
+                Interested in testing the 3-role OSINT prototype? Request demo credentials
+                directly via email or WhatsApp.
               </p>
-              <a
-                href="https://brand-opinion.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--cs-color-accent)] px-4 py-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-white transition-opacity hover:opacity-90"
-              >
-                Open Live Prototype ↗
-              </a>
-            </div>
-          </div>
-
-          {/* 3-Role Demo Credentials */}
-          <div className="mt-6 grid grid-cols-1 gap-3 border-t border-[var(--cs-color-border)] pt-6 md:grid-cols-3">
-            {DEMO_ACCOUNTS.map((acc) => (
-              <div
-                key={acc.role}
-                className="flex flex-col gap-1 rounded-xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg)] p-4"
-              >
-                <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--cs-color-accent)]">
-                  {acc.role} Login
-                </span>
-                <code className="font-mono text-[11px] text-[var(--cs-color-text-primary)]">
-                  {acc.email} / {acc.password}
-                </code>
-                <span className="mt-1 font-sans text-[11px] text-[var(--cs-color-text-muted)]">
-                  {acc.access}
-                </span>
+              <div className="mt-2 flex flex-wrap gap-2">
+                <a
+                  href={`mailto:${email}?subject=Brand%20Opinion%20Prototype%20Access`}
+                  className="inline-flex w-fit items-center gap-1.5 rounded-full bg-[var(--cs-color-accent)] px-4 py-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-white transition-opacity hover:opacity-90"
+                >
+                  Request via Email ↗
+                </a>
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-fit items-center gap-1.5 rounded-full border border-[var(--cs-color-border)] px-4 py-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--cs-color-text-primary)] transition-colors hover:border-[var(--cs-color-text-primary)]"
+                >
+                  WhatsApp ↗
+                </a>
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </div>

@@ -17,7 +17,7 @@ export function FooterCTA() {
       className="flex flex-col justify-between bg-primary px-6 py-16 text-primary-foreground md:px-12 md:py-24"
     >
       <div className="max-w-5xl">
-        <div className="mb-6 font-mono text-[0.7rem] tracking-[0.28em] uppercase opacity-70">
+        <div className="mb-3 font-mono text-[0.7rem] tracking-[0.28em] uppercase opacity-70">
           <span>Get in Touch</span>
         </div>
 
@@ -44,24 +44,24 @@ export function FooterCTA() {
           ))}
         </h2>
 
-        <p className="mt-6 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
+        <p className="mt-3 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
           Available for Lead Product Designer, Systems Lead positions, and high-impact
           product strategy contracts. Open to international remote &amp; hybrid teams.
         </p>
 
         {/* Dual-Track Conversion Actions */}
-        <div className="mt-10 flex flex-wrap items-center gap-4 sm:gap-6">
+        <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-5">
           <a
             href={`mailto:${email}`}
-            className="group inline-flex items-center gap-3 rounded-full bg-primary-foreground px-8 py-4 text-sm font-medium text-primary transition-opacity hover:opacity-90"
+            className="group inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 px-6 py-4 text-sm font-medium text-primary-foreground transition-colors hover:border-primary-foreground hover:bg-primary-foreground/10"
             aria-label={`Send email to ${email}`}
           >
             <span>Send Email</span>
             <span
-              className="transition-transform duration-300 group-hover:translate-x-1"
+              className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               aria-hidden="true"
             >
-              →
+              ↗
             </span>
           </a>
 
@@ -69,7 +69,7 @@ export function FooterCTA() {
             href={cvUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 px-7 py-4 text-sm font-medium text-primary-foreground transition-colors hover:border-primary-foreground hover:bg-primary-foreground/10"
+            className="group inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 px-6 py-4 text-sm font-medium text-primary-foreground transition-colors hover:border-primary-foreground hover:bg-primary-foreground/10"
           >
             <span>View Resume / CV</span>
             <span
@@ -99,7 +99,7 @@ export function FooterCTA() {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 rounded-full border border-primary-foreground/20 px-5 py-4 text-sm text-primary-foreground/80 transition-colors hover:text-primary-foreground hover:border-primary-foreground/40"
+            className="group inline-flex items-center gap-2 rounded-full border border-primary-foreground/30 px-6 py-4 text-sm font-medium text-primary-foreground transition-colors hover:border-primary-foreground hover:bg-primary-foreground/10"
           >
             <span>Quick Chat (WhatsApp)</span>
             <span

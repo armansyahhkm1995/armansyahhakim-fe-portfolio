@@ -44,8 +44,8 @@ export default function SectionFriction() {
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
             The bottleneck was never importing a 3D model. It was configuring how anyone can interact with it.
           </h2>
-          <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
-            Traditional 3D authoring trapped domain practitioners in an engineering dependency loop. To empower non-technical users to build interactive 3D simulations themselves, we replaced manual C# scripting with visual script templates.
+            <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
+            There was no middle validation layer between Blender 3D artists and Unity Level Designers—one broken mesh could disrupt an entire Unity scene, and basic interactions had to be re-scripted from scratch. I designed a standalone desktop bridge using 5 visual script templates (drag, rotate, label, outline, slice) to validate assets before Unity integration.
           </p>
         </div>
 

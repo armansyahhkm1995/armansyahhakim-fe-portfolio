@@ -3,9 +3,10 @@
 import { motion } from "motion/react";
 
 const METADATA = [
-  ["Role", "Lead Systems & Product Designer"],
-  ["Scope", "IoT Telemetry · Grid Control · Scheduling Engine · Spatial Modeling"],
-  ["Platform", "Responsive Industrial Web Application"],
+  ["Role", "Lead Product Designer"],
+  ["Team", "8 Engineers (2 BE, 1 FE, 1 DevOps, 2 Infra) + Me"],
+  ["Scope", "IoT Telemetry · Grid Control · Scheduling · Spatial Modeling"],
+  ["Status", "Software Handoff Complete · Wind Tunnel Install (Dec–Mar)"],
 ] as const;
 
 const lines = [
@@ -51,13 +52,13 @@ export default function SectionHero() {
           <div className="flex flex-col gap-8">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
               In industrial facilities and high-voltage campuses, engineering teams historically
-              relied on forensic utility bills and manual switchgear patrols. This case study details
-              how we architected a real-time IoT energy management system—translating raw Modbus
-              telemetry, asynchronous control handshakes, and spatial circuit modeling into operational
-              agency.
+              relied on forensic utility bills and manual switchgear patrols. Working with an
+              8-person engineering squad, I led product and systems design to translate raw Modbus
+              telemetry, gateway MAC-address meter hierarchies, and asynchronous control handshakes
+              into operational agency.
             </p>
 
-            <dl className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-3 sm:gap-8 lg:gap-12">
+            <dl className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 sm:gap-8 lg:gap-10">
               {METADATA.map(([label, value]) => (
                 <div key={label} className="flex flex-col gap-1.5">
                   <dt className="font-mono text-[10px] uppercase tracking-wide text-[var(--cs-color-text-muted)]">
@@ -89,39 +90,42 @@ export default function SectionHero() {
           </figcaption>
         </figure>
 
-        {/* Executive Summary Card (At-a-Glance) */}
+        {/* Verdict & Key Architectural Fork (Answer-First) */}
         <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              EXECUTIVE SUMMARY
+              VERDICT &amp; KEY ARCHITECTURAL FORK
+            </span>
+            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
+              EVIDENCE TIER: PRD v1.0 TARGETS &amp; PRODUCTION HANDOFF (HARDWARE INSTALL DEC–MAR)
             </span>
           </div>
 
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                01 / The Friction
+                01 / The Stakes &amp; Ownership
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Facility engineers were blind to intraday power anomalies. Monitoring required manual guard switchgear patrols, leaving high-draw circuits running unmonitored until surprise monthly utility bills.
+                Facility engineers had no intraday visibility or remote relay control. I owned the end-to-end UX architecture, PRD v1.0 specification, and hardware-to-UI state model across an 8-person engineering team.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                02 / The Mechanism
+                02 / The Pivot (Rejected Topology)
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Architected a full-stack IoT telemetry pipeline (Modbus RS485 meters → Edge Gateways → ThingsBoard MQTT) paired with a room-centric spatial interface and asynchronous stateful control handshakes.
+                I initially modeled Building (Parent) → Room (Child) Smart kWh meters. Field validation proved each building uses 1 Gateway detecting MAC addresses, with Room-level Parent meters and Device-level Child meters—so I rebuilt the IA before handoff.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                03 / The Impact
+                03 / Delivery &amp; PRD Targets
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Transformed facility operations from forensic billing analysis into live incident intervention. Enabled instant remote load shedding and automated off-peak scheduling across high-voltage campuses.
+                Software handoff is complete while wind-tunnel power generation hardware installs (Dec–Mar). Designed against PRD v1.0 KPIs: &lt;60s monitoring &amp; device control, &lt;30s report generation, and ≥10% consumption reduction target.
               </p>
             </div>
           </div>

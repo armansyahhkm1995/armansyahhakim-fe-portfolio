@@ -2,9 +2,9 @@ export const falahOneProject = {
   slug: "falahOne",
   title: "Falah One",
   description:
-    "A product experience designed to turn distributed energy data into clearer monitoring, control, and operational decisions.",
+    "An enterprise design system unifying Web, Unity 3D, and brand content teams under a shared token architecture and component governance.",
   seoDescription:
-    "A UX case study on designing an Energy Management System for monitoring, controlling, and analyzing electricity usage across a connected building.",
+    "A Lead Product Design case study on building Falah One, a multi-platform design system uniting Web, Unity 3D, and brand content squads at Falah Inovasi Teknologi.",
   year: "2026",
   role: "Lead Product Designer",
   discipline: "Product Design",

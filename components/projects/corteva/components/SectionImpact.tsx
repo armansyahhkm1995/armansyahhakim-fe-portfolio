@@ -17,24 +17,24 @@ const BEHAVIORAL_METRICS = [
   },
   {
     phase: "Commercial Outcome",
-    state: "High-Confidence Adoption",
+    state: "Active Community Engagement",
     behavior:
-      "Direct commitments placed with local agricultural kiosks for the forthcoming planting cycle.",
+      "Direct field dialogue across 4 validated community touchpoints—PRISMA, Little Farmers, Ibu Hebat, and Sahabat—alongside live stakeholder plot reviews.",
   },
 ];
 
 const PRINCIPLES = [
   {
     title: "01. Physical Space as an Interface",
-    body: "The field was not merely a backdrop—it was a structured information architecture. Sightlines, physical pacing, and tactile stations replaced digital UI elements.",
+    body: "The rice field was not merely a backdrop—it was a structured spatial system. Sightlines, bamboo walkways, tent zoning, and tactile stations guided attention without a single screen.",
   },
   {
     title: "02. Evidence-First De-Risking",
-    body: "In high-stakes ecosystems (whether farming or enterprise software), users refuse innovation until the risk of failure is demonstrably eliminated.",
+    body: "In high-stakes physical environments, stakeholders and farmers refuse new practices until performance can be inspected side-by-side in real soil conditions.",
   },
   {
-    title: "03. Designing for Outcomes, Not Polish",
-    body: "Success was not measured by cosmetic event decorations, but by whether farmers willingly altered their seasonal seed choices.",
+    title: "03. Designing for Presence, Not Polish",
+    body: "Success was not measured by indoor stage polish, but by bringing leadership and local farming communities directly onto the paddy to observe field reality firsthand.",
   },
 ];
 

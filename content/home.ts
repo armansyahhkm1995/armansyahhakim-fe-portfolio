@@ -25,7 +25,7 @@ export const buyerSituations: BuyerSituation[] = [
     subtitle: "Decision-Support Environments",
     description:
       "Transforming high-density telemetry, sensor feeds, and scientific datasets into intuitive operational interfaces without cognitive overload.",
-    relatedProjects: ["Corteva", "EMS"],
+    relatedProjects: ["EMS"],
   },
   {
     index: "02",
@@ -47,21 +47,44 @@ export const buyerSituations: BuyerSituation[] = [
 
 export const featuredProjects: PortfolioProject[] = [
   {
-    slug: "corteva",
+    slug: "ems",
     index: "01",
-    title: "Corteva",
+    title: "EMS",
     description:
-      "Designing an agricultural intelligence platform that transforms multi-layered crop telemetry, weather, and field data into high-confidence advisory decisions.",
-    partner: "Corteva Agriscience",
-    discipline: "Experience Design",
-    domainTag: "Enterprise AgTech • Telemetry Data",
-    outcomeMetric: "Turned dense agronomical data into actionable field advisory workflows.",
-    image:
-      "/images/corteva/SectionHero - Corteva and farmer photo session.webp",
+      "A mission-critical energy management system built to monitor, control, and optimize distributed high-voltage energy grids in real-time.",
+    partner: "Energy Management System",
+    discipline: "Product Design",
+    domainTag: "Industrial IoT • Power Grid Operations",
+    outcomeMetric: "Mitigated operator fatigue during high-stakes grid telemetry fluctuations.",
+    image: "/images/ems/Rancangan skema EMS.webp",
+  },
+  {
+    slug: "vts",
+    index: "02",
+    title: "VTS Workbench & Training",
+    description:
+      "An interactive 3D training authoring platform that turns steep Unity engineering pipelines into an approachable scenario builder for maintenance instructors.",
+    partner: "Virtual Training System",
+    discipline: "Product Design",
+    domainTag: "Simulation • 3D Authoring Suite",
+    outcomeMetric: "Democratized 3D training module creation without requiring coding skills.",
+    image: "/images/vts/Hero.webp",
+  },
+  {
+    slug: "falahOne",
+    index: "03",
+    title: "Falah One",
+    description:
+      "An enterprise internal design system establishing cross-team design language, accessible token architecture, and reusable component libraries.",
+    partner: "Falah Inovasi Teknologi",
+    discipline: "Design Architecture",
+    domainTag: "Design Systems • Governance",
+    outcomeMetric: "Unified cross-squad front-end, Unity 3D, and brand content delivery.",
+    image: "/images/falahOne/falah_hero.webp",
   },
   {
     slug: "amase",
-    index: "02",
+    index: "04",
     title: "AMASE",
     description:
       "Redesigning a case management and aftercare social support platform to coordinate offender rehabilitation progress across inter-agency caseworkers.",
@@ -73,39 +96,16 @@ export const featuredProjects: PortfolioProject[] = [
       "/images/amase/Assoc Prof Muhammad Faishal Ibrahim chatting with inmates from the Integrated Criminogenic Programme.webp",
   },
   {
-    slug: "ems",
-    index: "03",
-    title: "EMS",
-    description:
-      "A mission-critical energy management system built to monitor, control, and optimize distributed high-voltage energy grids in real-time.",
-    partner: "Energy Management System",
-    discipline: "Product Design",
-    domainTag: "Industrial IoT • Power Grid Operations",
-    outcomeMetric: "Mitigated operator fatigue during high-stakes grid telemetry fluctuations.",
-    image: "/images/ems/Rancangan skema EMS.webp",
-  },
-  {
-    slug: "falahOne",
-    index: "04",
-    title: "Falah One",
-    description:
-      "An enterprise internal design system establishing cross-team design language, accessible token architecture, and reusable component libraries.",
-    partner: "Falah Inovasi Teknologi",
-    discipline: "Design Architecture",
-    domainTag: "Design Systems • Governance",
-    outcomeMetric: "Unified cross-squad front-end delivery and eliminated design fragmentation.",
-    image: "/images/falahOne/falah_hero.webp",
-  },
-  {
-    slug: "vts",
+    slug: "corteva",
     index: "05",
-    title: "VTS Workbench & Training",
+    title: "Corteva",
     description:
-      "An interactive 3D training authoring platform that turns steep Unity engineering pipelines into an approachable scenario builder for maintenance instructors.",
-    partner: "Virtual Training System",
-    discipline: "Product Design",
-    domainTag: "Simulation • 3D Authoring Suite",
-    outcomeMetric: "Democratized 3D training module creation without requiring coding skills.",
-    image: "/images/vts/Hero.webp",
+      "Designing a spatial field-based learning experience in Karawang where farmers and stakeholders verify hybrid rice performance directly on active paddies.",
+    partner: "Corteva Agriscience",
+    discipline: "Experience Design",
+    domainTag: "Experiential Systems • Field Engagement",
+    outcomeMetric: "Replaced passive slide seminars with live paddy verification across 4 community programs.",
+    image:
+      "/images/corteva/SectionHero - Corteva and farmer photo session.webp",
   },
 ];

@@ -36,8 +36,9 @@ export function Hero() {
 
           <div className="mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             <p>
-              Combining business understanding, product thinking, and engineering to create
-              solutions that improve how businesses work.
+              Lead Product Designer specializing in complex SaaS &amp; OSINT dashboards, CRO,
+              multi-platform design systems, and Unity 3D simulation software for defense and
+              education — combining business understanding, product thinking, and engineering.
             </p>
           </div>
 

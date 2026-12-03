@@ -30,9 +30,9 @@ const FRICTION_POINTS: FrictionPoint[] = [
   },
   {
     index: "04",
-    condition: "Unstructured historical baselines",
-    consequence: "Zero visibility into diurnal consumption curves, equipment degradation trends, or peak tariff overages.",
-    mitigation: "Time-series database archiving with automated hourly, daily, and monthly comparative aggregation.",
+    condition: "Mismatched meter hierarchy assumptions",
+    consequence: "My initial Building-Parent → Room-Child Smart kWh model broke down against field wiring: a single building Gateway auto-detects MAC addresses where each room owns a Parent meter and each individual asset owns a Child meter.",
+    mitigation: "I restructured the IA to Gateway (Building MAC discovery) → Room Parent Smart kWh → Device Child Smart kWh, preserving true electrical attribution.",
   },
 ];
 

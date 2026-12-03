@@ -98,39 +98,42 @@ export default function SectionHero() {
           </div>
         </div>
 
-        {/* Executive Summary Card */}
+        {/* Verdict & Key Architectural Fork (Answer-First) */}
         <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              EXECUTIVE SUMMARY
+              VERDICT &amp; KEY ARCHITECTURAL FORK
+            </span>
+            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
+              STATUS: ACTIVE INTERNAL DEVELOPMENT (UNITY &amp; LEVEL DESIGN WORKFLOW)
             </span>
           </div>
 
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                01 / The Friction
+                01 / The Pipeline Gap
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Domain instructors and non-technical practitioners could not produce interactive 3D procedures without dedicated Unity programmers writing bespoke C# code, creating lengthy production backlogs.
+                There was no middle software between 3D Content (Blender) and Unity Level Design. Faulty 3D meshes broke entire Unity scenes, and Level Designers had to re-script basic interactions from scratch for every object.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                02 / The Mechanism
+                02 / The Fork (5 Script Templates)
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Architected a decoupled dual-system desktop suite: VTS Workbench (zero-code 3D asset staging &amp; visual script templates) and Interactive 3D Player (distraction-free procedural evaluation).
+                I rejected building a full Unity Inspector clone or heavy node editor. Instead, I scoped VTS to 5 reusable templates (drag, rotate, label, outline, slice) that cover our core government and education simulation projects.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                03 / The Impact
+                03 / Role &amp; Delivery
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Slashed 3D interaction authoring from weeks of game engine programming down to under 4 hours of visual script configuration by everyday practitioners, requiring zero lines of code.
+                I led product architecture and UX across Workbench (staging &amp; validation) and the Runtime Player—enabling Level Designers to validate Blender assets before importing them into Unity.
               </p>
             </div>
           </div>

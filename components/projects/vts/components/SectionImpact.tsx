@@ -17,40 +17,40 @@ interface ReflectionItem {
 
 const IMPACT_METRICS: MetricCard[] = [
   {
-    value: "90%",
-    label: "Authoring Cycle Reduction",
-    detail: "From 6 weeks of dedicated Unity developer sprints to under 4 hours of visual script templating by everyday practitioners.",
+    value: "5",
+    label: "Core Script Templates",
+    detail: "Drag, rotate, label, outline, and slice—covering the foundational interactions used across Falah's government and education 3D simulations.",
   },
   {
     value: "0",
-    label: "Lines of Code Required",
-    detail: "Domain practitioners author complex multi-step 3D interactions with zero C# programming knowledge.",
+    label: "Lines of C# for Previewing",
+    detail: "Unity Level Designers validate 3D asset behavior in standalone desktop mode before importing into production scenes, avoiding scene-breaking mesh surprises.",
   },
   {
-    value: "100%",
-    label: "3D Model Precision",
-    detail: "High-density mechanical and equipment assemblies ingested without loss of geometric accuracy.",
+    value: "Active",
+    label: "Internal Pipeline Rollout",
+    detail: "Currently in active development with Unity developers and Level Designers as the middle software bridge from Blender to Unity.",
   },
 ];
 
 const REFLECTIONS: ReflectionItem[] = [
   {
     number: "01",
-    title: "Simplification over emulation",
+    title: "What I realized: The real bottleneck was a missing middle bridge",
     description:
-      "VTS does not attempt to reproduce the entire Unity or Blender game engine. By focusing strictly on practical 3D interaction workflows using script templates, we eliminated 80% of tool complexity and cognitive fatigue.",
+      "I initially focused on 3D import UX, but talking with Unity Level Designers and 3D Content artists revealed the deeper failure: broken Blender models were crashing live Unity scenes. VTS became the pre-flight sandbox before Unity.",
   },
   {
     number: "02",
-    title: "Familiarity as a design strategy",
+    title: "Simplification over emulation (5 templates vs full Inspector)",
     description:
-      "Borrowing established 3D outliner and spatial gizmo conventions reduced the conceptual leap for practitioners, cutting initial onboarding from days to under 30 minutes.",
+      "I deliberately rejected replicating Unity's full Inspector or node-graph programming. Constraining VTS to 5 practical templates eliminated tool bloat while covering our real simulation pipeline.",
   },
   {
     number: "03",
     title: "Partitioning authoring from runtime evaluation",
     description:
-      "Workbench provides focused visual script templating; the Interactive Player delivers distraction-free operation. Strictly partitioning these two environments preserved system stability and user focus.",
+      "I separated Workbench (staging & template configuration) from the Interactive Player (distraction-free simulation review) so stakeholders and instructors never touch raw hierarchy controls.",
   },
 ];
 

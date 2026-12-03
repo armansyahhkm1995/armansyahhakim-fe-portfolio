@@ -65,39 +65,42 @@ export default function SectionHero() {
           </div>
         </div>
 
-        {/* Executive Summary Card */}
+        {/* Verdict & Cross-Division Leadership (Answer-First) */}
         <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              EXECUTIVE SUMMARY
+              VERDICT &amp; CROSS-DIVISION LEADERSHIP
+            </span>
+            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
+              EVIDENCE TIER: OBSERVED WORKFLOW BENCHMARK (3 DIVISIONS)
             </span>
           </div>
 
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                01 / The Friction
+                01 / The Organizational Friction
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Cross-squad front-end delivery was completely fragmented across 3 core teams: Web developers (web, mobile apps, SaaS), Unity developers (VR/AR &amp; 3D simulations), and Content developers (landing pages, compros, social media).
+                UI/UX and FE teams constantly clashed over style guides, rebuilding local design systems from zero (3–4 weeks per concept). Meanwhile, Unity 3D and Content teams (including falahtech.co.id) lacked any shared brand or component baseline.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                02 / The Mechanism
+                02 / My Phased Rollout &amp; Fork
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Architected a multi-tier design token pipeline (Primitive → Semantic → Component) compiling to both Tailwind CSS for web apps and Unity C# ScriptableObjects for immersive 3D/VR environments.
+                After aligning with my Head of Division, I rolled out Falah One iteratively: FE first → Unity 3D → Content. For Unity, I rejected forcing 2D DOM rules onto VR spatial components (e.g., 3D hand-and-watch rig interactions), separating spatial specs while sharing brand tokens.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                03 / The Impact
+                03 / Measured Workflow Impact
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Unified 3 core technical squads under a single design language, slashed new module UI implementation time by 65%, and enforced 100% WCAG AA contrast compliance across all high-density cockpits.
+                Concept &amp; local design system turnaround dropped from 3–4 weeks to ~2 weeks (and ~1 week when paired with Agentic AI workflows), while unifying 3 divisions under 100% WCAG AA contrast tokens.
               </p>
             </div>
           </div>

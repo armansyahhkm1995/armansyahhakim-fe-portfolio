@@ -94,11 +94,14 @@ export default function SectionHero() {
           </figcaption>
         </figure>
 
-        {/* Executive Summary Card */}
+        {/* Verdict & Field System (Answer-First) */}
         <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              EXECUTIVE SUMMARY
+              VERDICT &amp; ON-SITE FIELD SYSTEM (MARCH 18, 2019)
+            </span>
+            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
+              PURELY PHYSICAL EXPERIENTIAL DESIGN · 4 VALIDATED COMMUNITY TOUCHPOINTS
             </span>
           </div>
 
@@ -109,37 +112,37 @@ export default function SectionHero() {
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
                 Deep-rooted farmer skepticism toward hybrid seeds. Seminar slides failed to build trust
-                where a single crop failure risks bankruptcy.
+                where a single crop failure risks family livelihood.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                The Strategic Shift
+                The Spatial Shift
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Moved education from hotel ballrooms to side-by-side test plots. Enabled farmers to
-                examine crops and calculate yields themselves.
+                Moved presentations directly onto active Karawang rice paddies via H2H plot comparisons
+                (Corteva Program vs. Farmer Practice), letting leadership and farmers inspect crops together.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                System Artifacts
+                Community Touchpoints
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Comparative route architecture, demonstration tents, educational signage, and on-site
-                traditional threshing stations.
+                Designed dedicated field tents, wayfinding signage, and engagement booths for 4 local
+                programs: PRISMA, Little Farmers, Ibu Hebat, and Sahabat.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                Verified Outcome
+                Observed Outcome
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Direct commercial seed commitments placed on-site with regional kiosks; model adopted as
-                Corteva regional benchmark.
+                Sparked live dialogue between visiting executives, agronomists, and local residents directly
+                in the paddy fields—grounded in physical observation rather than slide decks.
               </p>
             </div>
           </div>

@@ -2,11 +2,11 @@ export const cortevaProject = {
   slug: "corteva",
   title: "Corteva",
   description:
-    "A product experience designed to transform complex agricultural data into clearer and more actionable decisions.",
+    "An on-site agricultural field experience in Karawang turning passive product seminars into direct crop verification with local farming communities.",
   seoDescription:
-    "A case study on designing an agricultural learning ecosystem for Corteva Agriscience, helping farmers better understand and trust agricultural innovation.",
-  year: "2025",
-  role: "Lead Product Designer",
-  discipline: "Product Design",
+    "A case study on designing an experiential field learning journey for Corteva Agriscience in Karawang, helping farmers verify hybrid seed performance firsthand.",
+  year: "2019",
+  role: "Experience & Systems Designer",
+  discipline: "Experience Design",
   ogImage: "/images/corteva/SectionContext - Rice field.webp",
 };

@@ -18,39 +18,39 @@ interface ImpactMetric {
 const REFLECTION_LEARNINGS: ReflectionLearning[] = [
   {
     number: "01",
-    title: "System understanding precedes interface design",
+    title: "What I got wrong: Assuming Building → Room meter hierarchy",
     description:
-      "Creating modern UI cards is straightforward. Mapping those cards to dynamic Modbus meter topologies, gateway packet constraints, and ThingsBoard entities is where real enterprise value is unlocked.",
+      "I initially designed Buildings as Parent Smart kWh meters and Rooms as Children. Validating with field users and backend engineers revealed 1 Gateway per building detects MAC addresses for Room-level Parent meters and Device-level Child meters—forcing a full IA restructure before handoff.",
   },
   {
     number: "02",
     title: "Role boundaries create interface boundaries",
     description:
-      "We discovered early that facility managers, daily security guards, and financial auditors operate in separate mental universes. The interface must adapt contextually to protect high-stakes hardware controls.",
+      "I separated PJ Gedung (live control), Building Leadership (consumption evaluation), and Administrators (gateway, room & role setup) so daily monitoring never exposes high-voltage relay toggles to the wrong role.",
   },
   {
     number: "03",
-    title: "Acknowledge and design around hardware latency",
+    title: "Rejecting optimistic UI for physical relays",
     description:
-      "In industrial IoT, requested state ≠ actual physical state. When users toggle high-voltage relays, immediate optimistic UI confirms a lie that breeds operator panic. State machines must transparently reflect physical verification.",
+      "I pushed back against instant toggle feedback. Because physical relays have 1–4s mechanical lag, optimistic UI confirms a lie that causes panic double-clicking. State machines must reflect actual hardware verification.",
   },
 ];
 
 const IMPACT_METRICS: ImpactMetric[] = [
   {
-    value: "100%",
-    label: "Elimination of Manual Patrols",
-    detail: "Guards and facility crew no longer walk miles across campuses to verify switchboard statuses.",
+    value: "< 60s",
+    label: "PRD Target · Monitoring & Relay Control",
+    detail: "PRD v1.0 SLA target for remote telemetry visibility and physical device switching (replacing manual on-site patrols).",
   },
   {
-    value: "< 3s",
-    label: "Incident Triage Velocity",
-    detail: "Intraday power spikes and breaker trips are surfaced and localized immediately instead of weeks later.",
+    value: "≥ 10%",
+    label: "PRD Target · Energy Reduction",
+    detail: "Targeted electricity consumption reduction via automated scheduling and anomaly alerts (measured post wind-tunnel install).",
   },
   {
-    value: "0",
-    label: "Accidental Trip Incidents",
-    detail: "Zero critical circuits inadvertently severed thanks to fail-safe confirmation modals and RBAC controls.",
+    value: "< 30s",
+    label: "PRD Target · Report & Handoff Status",
+    detail: "Automated PDF/Excel report generation target. Software handoff complete; wind-tunnel hardware installation runs Dec–Mar.",
   },
 ];
 

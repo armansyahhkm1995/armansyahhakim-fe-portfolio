@@ -17,40 +17,40 @@ interface ReflectionItem {
 
 const IMPACT_METRICS: MetricCard[] = [
   {
-    value: "65%",
-    label: "Faster UI Delivery Velocity",
-    detail: "New interface modules across web, Unity, and content ship in days instead of multi-week custom asset sprints.",
+    value: "3–4w → ~1–2w",
+    label: "Concept & Local DS Turnaround",
+    detail: "UI/UX concepting dropped from 3–4 weeks to ~2 weeks with Falah One templates, and ~1 week when paired with Agentic AI workflows.",
   },
   {
     value: "3",
-    label: "Squad Ecosystems Unified",
-    detail: "Web (web/mobile/SaaS), Unity (VR/AR/simulations), and Content (landing/compro/social) now draw from a single synchronized token architecture.",
+    label: "Divisions Unified",
+    detail: "Web/FE, Unity 3D (VR/AR simulations), and Content/Brand (falahtech.co.id, social media, brochures, lanyards) aligned under one brand architecture.",
   },
   {
     value: "100%",
-    label: "WCAG AA Contrast Compliance",
-    detail: "Eliminated eye strain in dark industrial telemetry cockpits and Fresnel-lens VR environments.",
+    label: "WCAG AA Contrast Tokens",
+    detail: "Verified contrast compliance at the design token level across dark telemetry cockpits and Fresnel-lens VR environments.",
   },
 ];
 
 const REFLECTIONS: ReflectionItem[] = [
   {
     number: "01",
-    title: "A design system is a shared contract, not a Figma stamp",
+    title: "What was hard: 3D VR spatial UX vs 2D web style guides",
     description:
-      "A UI library that lives only in Figma is just a drawing. True systemic leverage occurs when token changes compile deterministically into production Tailwind presets and Unity C# ScriptableObjects.",
+      "Standardizing 2D typography and CSS tokens with FE was straightforward. The real challenge was Unity 3D—like designing VR hand rigs and attaching a wristwatch in 3D space—where I had to learn Unity's spatial pipeline first instead of forcing 2D rules.",
   },
   {
     number: "02",
-    title: "Embrace platform-native physics instead of forcing uniformity",
+    title: "Phased buy-in beats top-down mandates",
     description:
-      "Attempting to force DOM flexbox rules into stereoscopic 3D space produces broken VR interactions. Multi-platform systems succeed by sharing mathematical tokens while respecting platform-native interaction ergonomics.",
+      "After aligning with my Head of Division, I onboarded FE first (highest daily friction), then Unity 3D (cutting asset R&D time), then Content (who proactively asked for training on the system).",
   },
   {
     number: "03",
-    title: "Participatory governance prevents shadow libraries",
+    title: "A design system is a shared contract, not a Figma file",
     description:
-      "When design system teams act like policing gatekeepers, squads create shadow components in secret. A lightweight RFC process encourages squads to contribute specialized primitives back to core.",
+      "True leverage happened when Falah One tokens became the promptable foundation for Agentic AI workflows—compressing concept-to-prototype delivery to ~1 week without sacrificing brand consistency.",
   },
 ];
 

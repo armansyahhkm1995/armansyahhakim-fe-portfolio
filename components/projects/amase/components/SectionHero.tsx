@@ -48,8 +48,9 @@ export default function SectionHero() {
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
               In Singapore, ex-offenders navigating post-release reintegration face a fragmented web
               of government ministries, social services, and grassroots charities. The legacy ACTS
-              platform functioned as a sterile agency telephone directory. This case study details
-              how we redesigned the experience into a guided, empathetic support ecosystem.
+              platform functioned as a sterile agency telephone directory. I led UX/UI strategy and
+              information architecture to reframe this directory into a guided, empathetic support
+              ecosystem prior to public-sector handoff.
             </p>
 
             <dl className="grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-4 sm:gap-8 lg:gap-12">
@@ -85,11 +86,14 @@ export default function SectionHero() {
           </figcaption>
         </figure>
 
-        {/* Executive Summary Card (At-a-Glance) */}
+        {/* Verdict & Handoff Status (Answer-First) */}
         <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              EXECUTIVE SUMMARY
+              VERDICT &amp; HANDOFF STATUS
+            </span>
+            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
+              STATUS: SINGLE-PHASE HANDOFF TO SINGAPORE PUBLIC SECTOR (NO POST-LAUNCH ANALYTICS)
             </span>
           </div>
 
@@ -109,28 +113,28 @@ export default function SectionHero() {
                 The Legacy Problem
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                A dense directory listing that forced desperate users to guess agency names and
-                eligibility criteria without guidance.
+                A dense 18-category directory listing that forced distressed users to guess agency names
+                and eligibility criteria without guidance.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                The Strategic Solution
+                My Key Decisions
               </span>
               <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Guided personalized intake questionnaire, simplified categorization, and caseworker
-                coordination touchpoints.
+                Separated personalized Home guidance from open Explore directories, added dedicated
+                helpline triage, and elevated peer-to-peer mentoring.
               </p>
             </div>
 
             <div className="flex flex-col gap-1.5">
               <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                Measurable Impact
+                Delivery &amp; Evidence Scope
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Transformed high-anxiety search into a 3-step action pathway, radically reducing
-                drop-off during the critical 90-day post-release window.
+                Completed and handed off directly to Singapore public-sector stakeholders. Direct
+                inmate/caseworker interviews and post-release metrics were outside project access.
               </p>
             </div>
           </div>

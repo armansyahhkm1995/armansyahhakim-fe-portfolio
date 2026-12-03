@@ -7,6 +7,8 @@ const SURFACES = [
     argument:
       "Executives do not debug boolean queries. This surface isolates total post volume, negative-sentiment spikes, top issues, and 1-click PDF export so leadership can brief stakeholders in under 60 seconds.",
     roleAccess: "Visible to: Executive (Read-Only), Analyst, Admin",
+    video: "/videos/brandOpinion/surface_01_executive.mp4",
+    poster: "/images/brandOpinion/surface_01_executive.webp",
   },
   {
     code: "SURFACE 02 · ISSUE & BOOLEAN QUERY TESTER (SMA-10 / SMA-11)",
@@ -14,6 +16,8 @@ const SURFACES = [
     argument:
       "Analysts combine AND / OR / NOT operators with exact-phrase matching and preview estimated volume + sample threads before saving—eliminating off-topic ingestion at the source.",
     roleAccess: "Visible to: Analyst, Admin",
+    video: "/videos/brandOpinion/surface_02_boolean_query.mp4",
+    poster: "/images/brandOpinion/surface_02_boolean_query.webp",
   },
   {
     code: "SURFACE 03 · POST DETAIL & SENTIMENT OVERRIDE (SMA-45 / SMA-56)",
@@ -21,6 +25,8 @@ const SURFACES = [
     argument:
       "When automated NLP misreads sarcasm or regional slang, Analysts inspect the original post, engagement metrics, and source link, then override the label—logging every correction for model tuning.",
     roleAccess: "Override enabled for: Analyst, Admin",
+    video: "/videos/brandOpinion/surface_03_sentiment_override.mp4",
+    poster: "/images/brandOpinion/surface_03_sentiment_override.webp",
   },
   {
     code: "SURFACE 04 · CRAWLER HEALTH & AUDIT LOG (SMA-04 / SMA-24)",
@@ -28,6 +34,8 @@ const SURFACES = [
     argument:
       "Tracks per-platform crawl schedules (15m / 30m / 1h), automatic retries on failure, and immutable audit logs covering issue edits, sentiment overrides, and data exports.",
     roleAccess: "Full control: Admin (Analyst: Crawler status view only)",
+    video: "/videos/brandOpinion/surface_04_audit_crawler.mp4",
+    poster: "/images/brandOpinion/surface_04_audit_crawler.webp",
   },
 ] as const;
 
@@ -68,7 +76,19 @@ export default function SectionOutput() {
               key={surface.code}
               className="flex flex-col justify-between gap-4 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8"
             >
-              <div className="flex flex-col gap-2">
+              <div className="flex flex-col gap-3">
+                <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-black">
+                  <video
+                    preload="metadata"
+                    src={surface.video}
+                    poster={surface.poster}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="h-full w-full object-cover"
+                  />
+                </div>
                 <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--cs-color-accent)]">
                   {surface.code}
                 </span>

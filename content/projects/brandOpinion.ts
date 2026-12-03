@@ -8,5 +8,5 @@ export const brandOpinionProject = {
   year: "2026",
   role: "Lead Product Designer",
   discipline: "Product Design",
-  ogImage: "",
+  ogImage: "/images/brandOpinion/brand_opinion_hero.webp",
 };

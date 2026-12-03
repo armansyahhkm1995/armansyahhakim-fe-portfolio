@@ -142,17 +142,17 @@ export default function SectionImpact() {
         {/* Navigation Footer */}
         <div className="flex flex-wrap items-center justify-between gap-6 border-t border-[var(--cs-color-border)] pt-8">
           <Link
-            href="/projects/falahOne"
+            href="/projects/ems"
             className="font-mono text-xs uppercase tracking-wider text-[var(--cs-color-text-secondary)] transition-colors hover:text-[var(--cs-color-text-primary)]"
           >
-            ← Previous Project: Falah One (Design Architecture)
+            ← Previous Project: EMS (Industrial IoT)
           </Link>
 
           <Link
-            href="/projects/corteva"
+            href="/projects/falahOne"
             className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[var(--cs-color-accent)] transition-colors hover:opacity-80"
           >
-            <span>Next Project: Corteva (Enterprise AgTech)</span>
+            <span>Next Project: Falah One (Design Architecture)</span>
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
           </Link>
         </div>

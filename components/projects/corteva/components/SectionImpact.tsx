@@ -134,17 +134,17 @@ export default function SectionImpact() {
         {/* Next Project Footer Bar */}
         <div className="flex flex-wrap items-center justify-between gap-6 border-t border-[var(--cs-color-border)] pt-8">
           <Link
-            href="/#transformations"
+            href="/projects/amase"
             className="font-mono text-xs uppercase tracking-wider text-[var(--cs-color-text-secondary)] transition-colors hover:text-[var(--cs-color-text-primary)]"
           >
-            ← Back to Transformations
+            ← Previous Project: AMASE (Public Sector)
           </Link>
 
           <Link
-            href="/projects/amase"
+            href="/projects/ems"
             className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[var(--cs-color-accent)] transition-colors hover:opacity-80"
           >
-            <span>Next Project: AMASE (Public Sector)</span>
+            <span>Next Project: EMS (Industrial IoT)</span>
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
           </Link>
         </div>

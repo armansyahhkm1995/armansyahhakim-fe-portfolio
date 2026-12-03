@@ -28,7 +28,7 @@ export default function SectionHero() {
         <div className="flex flex-col gap-10 md:gap-12 lg:gap-16">
           <header className="flex flex-col gap-4">
             <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--cs-color-accent)] md:text-xs">
-              OSINT &amp; SOCIAL MEDIA LISTENER · NDA-SANITIZED REMAKE · LIVE PROTOTYPE
+              OSINT &amp; SOCIAL MEDIA LISTENER · NDA-SANITIZED REMAKE
             </p>
 
             <h1 className="font-display text-[2.75rem] leading-[1.04] sm:text-[4.25rem] lg:text-[5.5rem] xl:text-[6.5rem]">
@@ -74,6 +74,25 @@ export default function SectionHero() {
             </dl>
           </div>
         </div>
+
+        {/* Hero video */}
+        <figure className="mt-8 md:mt-12 lg:mt-14">
+          <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-black">
+            <video
+              preload="metadata"
+              src="/videos/brandOpinion/brand_opinion_hero.mp4"
+              poster="/images/brandOpinion/brand_opinion_hero.webp"
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="h-full w-full object-cover"
+            />
+          </div>
+          <figcaption className="mt-3 font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
+            Brand Opinion Walkthrough: Dashboard sentiment KPIs, boolean topic setup, post-level override, and audit operations.
+          </figcaption>
+        </figure>
 
         {/* Verdict & Live Prototype Card (Answer-First) */}
         <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">

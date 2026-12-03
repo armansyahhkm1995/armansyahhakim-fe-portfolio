@@ -92,7 +92,7 @@ export const featuredProjects: PortfolioProject[] = [
     discipline: "Product Design",
     domainTag: "OSINT • Data Privacy (UU PDP)",
     outcomeMetric: "Live 3-role interactive prototype built around RBAC and boolean query validation.",
-    image: "",
+    image: "/images/brandOpinion/brand_opinion_hero.webp",
   },
   {
     slug: "amase",

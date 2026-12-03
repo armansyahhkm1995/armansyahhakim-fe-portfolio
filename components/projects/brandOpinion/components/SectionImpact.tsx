@@ -109,21 +109,20 @@ export default function SectionImpact() {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--cs-color-border)] pt-8">
+        <div className="flex flex-wrap items-center justify-between gap-6 border-t border-[var(--cs-color-border)] pt-8">
           <Link
-            href="/"
+            href="/projects/falahOne"
             className="font-mono text-xs uppercase tracking-wider text-[var(--cs-color-text-secondary)] transition-colors hover:text-[var(--cs-color-text-primary)]"
           >
-            ← Back to Selected Projects
+            ← Previous Project: Falah One (Design Architecture)
           </Link>
-          <a
-            href="https://brand-opinion.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-accent)] hover:underline"
+          <Link
+            href="/projects/amase"
+            className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[var(--cs-color-accent)] transition-colors hover:opacity-80"
           >
-            Launch Live Prototype ↗
-          </a>
+            <span>Next Project: AMASE (Public Sector)</span>
+            <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </Link>
         </div>
       </div>
     </section>

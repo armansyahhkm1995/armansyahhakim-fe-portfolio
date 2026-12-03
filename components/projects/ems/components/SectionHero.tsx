@@ -6,7 +6,7 @@ const METADATA = [
   ["Role", "Lead Product Designer"],
   ["Team", "8 Engineers (2 BE, 1 FE, 1 DevOps, 2 Infra) + Me"],
   ["Scope", "IoT Telemetry · Grid Control · Scheduling · Spatial Modeling"],
-  ["Status", "Software Handoff Complete · Wind Tunnel Install (Dec–Mar)"],
+  ["Status", "Software Handoff Complete · Wind Tunnel Install (Dec 2026–Mar 2027)"],
 ] as const;
 
 const lines = [
@@ -97,7 +97,7 @@ export default function SectionHero() {
               VERDICT &amp; KEY ARCHITECTURAL FORK
             </span>
             <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-              EVIDENCE TIER: PRD v1.0 TARGETS &amp; PRODUCTION HANDOFF (HARDWARE INSTALL DEC–MAR)
+              EVIDENCE TIER: PRD v1.0 TARGETS &amp; PRODUCTION HANDOFF (HARDWARE INSTALL DEC 2026–MAR 2027)
             </span>
           </div>
 
@@ -125,7 +125,7 @@ export default function SectionHero() {
                 03 / Delivery &amp; PRD Targets
               </span>
               <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Software handoff is complete while wind-tunnel power generation hardware installs (Dec–Mar). Designed against PRD v1.0 KPIs: &lt;60s monitoring &amp; device control, &lt;30s report generation, and ≥10% consumption reduction target.
+                Software handoff is complete while wind-tunnel power generation hardware installs (Dec 2026–Mar 2027). Designed against PRD v1.0 KPIs: &lt;60s monitoring &amp; device control, &lt;30s report generation, and ≥10% consumption reduction target.
               </p>
             </div>
           </div>

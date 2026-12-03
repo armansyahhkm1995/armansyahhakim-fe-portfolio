@@ -50,7 +50,7 @@ const IMPACT_METRICS: ImpactMetric[] = [
   {
     value: "< 30s",
     label: "PRD Target · Report & Handoff Status",
-    detail: "Automated PDF/Excel report generation target. Software handoff complete; wind-tunnel hardware installation runs Dec–Mar.",
+    detail: "Automated PDF/Excel report generation target. Software handoff complete; wind-tunnel hardware installation runs Dec 2026–Mar 2027.",
   },
 ];
 

@@ -287,26 +287,6 @@ export default function SectionOutput() {
                   ))}
                 </div>
               )}
-
-              {/* UX Feature Bulletins */}
-              <div className="flex flex-col gap-3 rounded-xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg)] p-4 sm:p-5">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--cs-color-text-primary)]">
-                  Critical Interaction Design Highlights:
-                </span>
-                <ul className="grid grid-cols-1 gap-2 md:grid-cols-3">
-                  {module.uxFeatures.map((spec, idx) => (
-                    <li
-                      key={idx}
-                      className="rounded-lg border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-3 font-[var(--cs-font-sans)] text-xs leading-relaxed text-[var(--cs-color-text-secondary)]"
-                    >
-                      <strong className="block font-mono text-[10px] text-[var(--cs-color-text-muted)]">
-                        FEATURE SPEC 0{idx + 1}
-                      </strong>
-                      {spec}
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </motion.article>
           ))}
         </div>

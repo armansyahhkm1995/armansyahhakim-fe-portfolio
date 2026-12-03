@@ -83,8 +83,20 @@ export const featuredProjects: PortfolioProject[] = [
     image: "/images/falahOne/falah_hero.webp",
   },
   {
-    slug: "amase",
+    slug: "brandOpinion",
     index: "04",
+    title: "Brand Opinion",
+    description:
+      "An NDA-sanitized OSINT social media listening platform featuring 3-tier RBAC, boolean query testing, and human-in-the-loop sentiment correction.",
+    partner: "OSINT Listening Prototype",
+    discipline: "Product Design",
+    domainTag: "OSINT • Data Privacy (UU PDP)",
+    outcomeMetric: "Live 3-role interactive prototype built around RBAC and boolean query validation.",
+    image: "",
+  },
+  {
+    slug: "amase",
+    index: "05",
     title: "AMASE",
     description:
       "Redesigning a case management and aftercare social support platform to coordinate offender rehabilitation progress across inter-agency caseworkers.",
@@ -97,7 +109,7 @@ export const featuredProjects: PortfolioProject[] = [
   },
   {
     slug: "corteva",
-    index: "05",
+    index: "06",
     title: "Corteva",
     description:
       "Designing a spatial field-based learning experience in Karawang where farmers and stakeholders verify hybrid rice performance directly on active paddies.",

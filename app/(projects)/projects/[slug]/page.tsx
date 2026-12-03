@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getProjectBySlug, getProjects } from "@/content/projects";
 import CortevaCaseStudy from "@/components/projects/corteva/components/CortevaCaseStudy";
 import AmaseCaseStudy from "@/components/projects/amase/components/AmaseCaseStudy";
+import BrandOpinionCaseStudy from "@/components/projects/brandOpinion/components/BrandOpinionCaseStudy";
 import EMSCaseStudy from "@/components/projects/ems/components/EMSCaseStudy";
 import FalahOneCaseStudy from "@/components/projects/falahOne/components/FalahOneCaseStudy";
 import VTSCaseStudy from "@/components/projects/vts/components/VTSCaseStudy";
@@ -13,6 +14,7 @@ import VTSCaseStudy from "@/components/projects/vts/components/VTSCaseStudy";
 const caseStudyRegistry = {
   corteva: CortevaCaseStudy,
   amase: AmaseCaseStudy,
+  brandOpinion: BrandOpinionCaseStudy,
   ems: EMSCaseStudy,
   falahOne: FalahOneCaseStudy,
   vts: VTSCaseStudy,

@@ -1,4 +1,5 @@
 import { amaseProject } from "./amase";
+import { brandOpinionProject } from "./brandOpinion";
 import { cortevaProject } from "./corteva";
 import { emsProject } from "./ems";
 import { falahOneProject } from "./falahOne";
@@ -6,6 +7,7 @@ import { vtsProject } from "./vts";
 
 export const projects = {
   amase: amaseProject,
+  brandOpinion: brandOpinionProject,
   corteva: cortevaProject,
   ems: emsProject,
   vts: vtsProject,

@@ -1,9 +1,5 @@
 "use client";
 
-import { motion } from "motion/react";
-
-const lines = ["The next transformation", "starts with one conversation."];
-
 const cvUrl = "/Armansyah-Hakim-Resume.pdf";
 const email = "armansyahhakim263@gmail.com";
 const linkedinUrl = "https://www.linkedin.com/in/armansyah-hakim-7422bab5/";
@@ -21,30 +17,7 @@ export function FooterCTA() {
           <span>Get in Touch</span>
         </div>
 
-        <h2 className="font-display text-[2.75rem] leading-[1.02] sm:text-[4.5rem] lg:text-[5.75rem] xl:text-[6.5rem]">
-          {lines.map((line, index) => (
-            <span
-              key={line}
-              className="block overflow-hidden pb-[0.15em] -mb-[0.15em]"
-            >
-              <motion.span
-                className="block"
-                initial={{ y: "115%" }}
-                whileInView={{ y: 0 }}
-                viewport={{ once: true }}
-                transition={{
-                  duration: 1,
-                  delay: 0.15 + index * 0.1,
-                  ease: [0.16, 1, 0.3, 1],
-                }}
-              >
-                {line}
-              </motion.span>
-            </span>
-          ))}
-        </h2>
-
-        <p className="mt-3 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
+        <p className="max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
           Available for Lead Product Designer, Systems Lead positions, and high-impact
           product strategy contracts. Open to international remote &amp; hybrid teams.
         </p>

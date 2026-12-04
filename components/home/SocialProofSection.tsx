@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import { EditorialSection } from "@/components/primitives/EditorialSection";
 import { Reveal } from "@/components/primitives/Reveal";
 
@@ -6,6 +8,7 @@ interface Recommendation {
   role: string;
   relationship: string;
   date: string;
+  avatar: string;
   quote: string;
 }
 
@@ -15,6 +18,7 @@ const RECOMMENDATIONS: Recommendation[] = [
     role: "Librarian",
     relationship: "Cross-Company Partner · Infogito",
     date: "Jan 2024",
+    avatar: "/images/endorsements/pei-syuan-jhang.webp",
     quote:
       "Working with Armansyah Hakim at Infogito was a rewarding experience, where his role as Project Manager and UX/UI Design Leader truly showcased his talent and responsibility. Armansyah's expertise in agile methodologies and UX/UI design significantly contributed to our team's success in innovating AI features for our mobile app. His leadership fostered a collaborative environment, making every project not just a task, but an opportunity for creative and technical growth. I highly recommend Armansyah for his exceptional skills and effective team management.",
   },
@@ -23,6 +27,7 @@ const RECOMMENDATIONS: Recommendation[] = [
     role: "Software Engineer (React / React Native)",
     relationship: "Direct Manager",
     date: "Nov 2022",
+    avatar: "/images/endorsements/jing-wei-chai.webp",
     quote:
       "Hakim is someone with a humble attitude and hard work. With his vital design skill, he can develop designs on various styling and theme. I will recommend it to another potential employer.",
   },
@@ -31,6 +36,7 @@ const RECOMMENDATIONS: Recommendation[] = [
     role: "Software Developer",
     relationship: "Engineering Teammate",
     date: "Oct 2022",
+    avatar: "/images/endorsements/abdillah-f.webp",
     quote:
       "Someone with a good attitude, a hard worker and as a UI/UX Designer he has good pixels perfectly. I am delighted to have worked with him and have no hesitation in recommending him to potential employers.",
   },
@@ -74,15 +80,24 @@ export function SocialProofSection() {
                   &ldquo;{item.quote}&rdquo;
                 </p>
 
-                <footer className="border-t border-border pt-4">
-                  <div className="text-sm font-medium text-foreground">
-                    {item.name}
-                  </div>
-                  <div className="mt-0.5 text-xs text-muted-foreground">
-                    {item.role}
-                  </div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground/80">
-                    {item.relationship} · {item.date}
+                <footer className="flex items-center gap-3.5 border-t border-border pt-4">
+                  <Image
+                    src={item.avatar}
+                    alt={`${item.name} profile photo`}
+                    width={44}
+                    height={44}
+                    className="size-11 shrink-0 rounded-full border border-border object-cover"
+                  />
+                  <div className="min-w-0">
+                    <div className="text-sm font-medium text-foreground">
+                      {item.name}
+                    </div>
+                    <div className="mt-0.5 text-xs text-muted-foreground">
+                      {item.role}
+                    </div>
+                    <div className="mt-1.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground/80">
+                      {item.relationship} · {item.date}
+                    </div>
                   </div>
                 </footer>
               </blockquote>

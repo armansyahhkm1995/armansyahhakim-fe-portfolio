@@ -1,0 +1,95 @@
+import { EditorialSection } from "@/components/primitives/EditorialSection";
+import { Reveal } from "@/components/primitives/Reveal";
+
+interface Recommendation {
+  name: string;
+  role: string;
+  relationship: string;
+  date: string;
+  quote: string;
+}
+
+const RECOMMENDATIONS: Recommendation[] = [
+  {
+    name: "Pei-Syuan Jhang",
+    role: "Librarian",
+    relationship: "Cross-Company Partner · Infogito",
+    date: "Jan 2024",
+    quote:
+      "Working with Armansyah Hakim at Infogito was a rewarding experience, where his role as Project Manager and UX/UI Design Leader truly showcased his talent and responsibility. Armansyah's expertise in agile methodologies and UX/UI design significantly contributed to our team's success in innovating AI features for our mobile app. His leadership fostered a collaborative environment, making every project not just a task, but an opportunity for creative and technical growth. I highly recommend Armansyah for his exceptional skills and effective team management.",
+  },
+  {
+    name: "Jing Wei Chai",
+    role: "Software Engineer (React / React Native)",
+    relationship: "Direct Manager",
+    date: "Nov 2022",
+    quote:
+      "Hakim is someone with a humble attitude and hard work. With his vital design skill, he can develop designs on various styling and theme. I will recommend it to another potential employer.",
+  },
+  {
+    name: "Abdillah F",
+    role: "Software Developer",
+    relationship: "Engineering Teammate",
+    date: "Oct 2022",
+    quote:
+      "Someone with a good attitude, a hard worker and as a UI/UX Designer he has good pixels perfectly. I am delighted to have worked with him and have no hesitation in recommending him to potential employers.",
+  },
+];
+
+const linkedinRecommendationsUrl =
+  "https://www.linkedin.com/in/armansyah-hakim-7422bab5/";
+
+export function SocialProofSection() {
+  return (
+    <EditorialSection id="endorsements" label="Endorsements">
+      <div className="flex flex-col gap-12">
+        <Reveal>
+          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+            <h2 className="font-display max-w-2xl text-2xl leading-snug sm:text-[2rem]">
+              Trusted by engineers, direct managers, and cross-functional partners.
+            </h2>
+
+            <a
+              href={linkedinRecommendationsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex w-fit items-center gap-2 font-mono text-xs uppercase tracking-wider text-muted-foreground transition-colors hover:text-foreground"
+            >
+              <span>Verify on LinkedIn</span>
+              <span
+                className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              >
+                ↗
+              </span>
+            </a>
+          </div>
+        </Reveal>
+
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {RECOMMENDATIONS.map((item, index) => (
+            <Reveal key={item.name} delay={index * 0.08}>
+              <blockquote className="flex h-full flex-col justify-between gap-6 border border-border p-6 md:p-8">
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  &ldquo;{item.quote}&rdquo;
+                </p>
+
+                <footer className="border-t border-border pt-4">
+                  <div className="text-sm font-medium text-foreground">
+                    {item.name}
+                  </div>
+                  <div className="mt-0.5 text-xs text-muted-foreground">
+                    {item.role}
+                  </div>
+                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground/80">
+                    {item.relationship} · {item.date}
+                  </div>
+                </footer>
+              </blockquote>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </EditorialSection>
+  );
+}

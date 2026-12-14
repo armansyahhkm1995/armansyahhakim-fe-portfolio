@@ -61,7 +61,7 @@ export default function SectionMechanism() {
         <div className="flex w-full items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold text-[var(--cs-color-text-secondary)]">
-              03
+              04
             </span>
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
               Interaction Engine &amp; Synchronization
@@ -75,7 +75,7 @@ export default function SectionMechanism() {
         {/* Section Headline */}
         <div className="flex flex-col gap-4">
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
-            Simplification over emulation: Five script templates that drive 80% of 3D model interactions.
+            Five core script templates our Unity team uses on every project: Rotate, Drag, Outline, Label, and Slice.
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
             Rather than forcing users to master complex game engines, VTS isolated the exact mathematical behaviors needed for everyday 3D object interaction and procedural inspection.

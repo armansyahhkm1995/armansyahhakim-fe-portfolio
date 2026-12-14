@@ -135,7 +135,7 @@ export default function SectionOutput() {
         <div className="flex w-full items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold text-[var(--cs-color-text-secondary)]">
-              04
+              05
             </span>
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
               Production Product Suite
@@ -149,7 +149,7 @@ export default function SectionOutput() {
         {/* Section Headline */}
         <div className="flex flex-col gap-4">
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
-            From raw 3D models to interactive simulations: Four core production interfaces.
+            Main goals of VTS across authoring and 3D training
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
             Every screen in the VTS suite was engineered for high ergonomic comfort, keyboard shortcut density, and distraction-free procedural operation.

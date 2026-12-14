@@ -18,10 +18,6 @@ export default function SectionHero() {
         <div className="flex flex-col gap-10 md:gap-12 lg:gap-16">
           {/* Header & Title */}
           <header className="flex flex-col gap-4">
-            <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--cs-color-accent)] md:text-xs">
-              INTERNAL DESIGN SYSTEM · FALAH INOVASI TEKNOLOGI · Q1 2026
-            </p>
-
             <h1 className="font-display text-[2.75rem] leading-[1.05] sm:text-[4.25rem] lg:text-[5.5rem] xl:text-[6.5rem]">
               {lines.map((line, index) => (
                 <span key={line} className="block overflow-hidden pb-1 sm:pb-2">
@@ -65,44 +61,25 @@ export default function SectionHero() {
           </div>
         </div>
 
-        {/* Verdict & Cross-Division Leadership (Answer-First) */}
-        <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              VERDICT &amp; CROSS-DIVISION LEADERSHIP
-            </span>
-            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-              EVIDENCE TIER: OBSERVED WORKFLOW BENCHMARK (3 DIVISIONS)
-            </span>
-          </div>
-
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                01 / The Organizational Friction
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                UI/UX and FE teams constantly clashed over style guides, rebuilding local design systems from zero (3–4 weeks per concept). Meanwhile, Unity 3D and Content teams (including falahtech.co.id) lacked any shared brand or component baseline.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                02 / My Phased Rollout &amp; Fork
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                After aligning with my Head of Division, I rolled out Falah One iteratively: FE first → Unity 3D → Content. For Unity, I rejected forcing 2D DOM rules onto VR spatial components (e.g., 3D hand-and-watch rig interactions), separating spatial specs while sharing brand tokens.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                03 / Measured Workflow Impact
-              </span>
-              <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Concept &amp; local design system turnaround dropped from 3–4 weeks to ~2 weeks (and ~1 week when paired with Agentic AI workflows), while unifying 3 divisions under 100% WCAG AA contrast tokens.
-              </p>
-            </div>
+        {/* Context Section */}
+        <div className="mt-12 flex flex-col gap-4 border-t border-[var(--cs-color-border)] pt-10">
+          <span className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-accent)]">
+            Context
+          </span>
+          <div className="flex max-w-[840px] flex-col gap-4 font-[var(--cs-font-sans)] text-[clamp(0.9rem,1.1vw,1.05rem)] leading-[1.75] text-[var(--cs-color-text-secondary)]">
+            <p>
+              When I joined Falah Inovasi Teknologi, UI/UX and Frontend engineers regularly clashed
+              over inconsistent style guides and components, and UI/UX had to build a local design
+              system from scratch for every project (3–4 weeks per concept). Meanwhile, the Unity 3D
+              and Content teams had no shared brand baseline at all.
+            </p>
+            <p>
+              After aligning with my Head of Division, I initiated Falah One and rolled it out in
+              phases—starting with Frontend, then Unity 3D (adapting for 3D spatial UX rather than
+              forcing 2D web rules), and finally Content (including falahtech.co.id). Concept and
+              local design system turnaround dropped to ~2 weeks, and ~1 week when paired with
+              Agentic AI workflows.
+            </p>
           </div>
         </div>
       </div>

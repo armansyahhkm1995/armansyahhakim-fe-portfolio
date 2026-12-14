@@ -80,20 +80,14 @@ export default function SectionFriction() {
               className="flex flex-col justify-between gap-4 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8"
             >
               <div className="flex flex-col gap-2">
+                <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
+                  {item.index}
+                </span>
                 <h3 className="font-[var(--cs-font-sans)] text-base font-bold text-[var(--cs-color-text-primary)]">
                   {item.condition}
                 </h3>
                 <p className="font-[var(--cs-font-sans)] text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
                   {item.consequence}
-                </p>
-              </div>
-
-              <div className="border-t border-[var(--cs-color-border)] pt-3">
-                <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--cs-color-accent)]">
-                  Architectural Response:
-                </span>
-                <p className="mt-1 font-[var(--cs-font-sans)] text-xs text-[var(--cs-color-text-primary)] font-medium">
-                  {item.mitigation}
                 </p>
               </div>
             </motion.div>

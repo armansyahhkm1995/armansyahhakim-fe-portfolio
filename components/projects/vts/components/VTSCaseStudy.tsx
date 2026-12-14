@@ -2,6 +2,7 @@ import {
   StickyNavigation,
   SectionHero,
   SectionFriction,
+  SectionMitigation,
   SectionMechanism,
   SectionOutput,
   SectionImpact,
@@ -17,6 +18,7 @@ export default function VTSCaseStudyPage() {
     >
       <SectionHero />
       <SectionFriction />
+      <SectionMitigation />
       <SectionMechanism />
       <SectionOutput />
       <SectionImpact />

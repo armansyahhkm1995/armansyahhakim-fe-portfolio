@@ -2,6 +2,7 @@ import {
   StickyNavigation,
   SectionHero,
   SectionFriction,
+  SectionStrategy,
   SectionMechanism,
   SectionOutput,
   SectionImpact,
@@ -17,6 +18,7 @@ export default function EMSCaseStudyPage() {
     >
       <SectionHero />
       <SectionFriction />
+      <SectionStrategy />
       <SectionMechanism />
       <SectionOutput />
       <SectionImpact />

@@ -2,6 +2,7 @@ import {
   StickyNavigation,
   SectionHero,
   SectionFriction,
+  SectionMitigation,
   SectionMechanism,
   SectionOutput,
   SectionImpact,
@@ -20,6 +21,7 @@ export default function BrandOpinionCaseStudy() {
     >
       <SectionHero />
       <SectionFriction />
+      <SectionMitigation />
       <SectionMechanism />
       <SectionOutput />
       <SectionImpact />

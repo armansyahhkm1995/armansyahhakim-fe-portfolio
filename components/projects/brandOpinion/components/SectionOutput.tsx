@@ -45,7 +45,7 @@ export default function SectionOutput() {
       <div className="mx-auto max-w-[1440px] px-6 md:px-8 lg:px-10">
         <div className="mb-12 flex items-center gap-3 border-b border-[var(--cs-color-border)] pb-6">
           <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-            04
+            05
           </span>
           <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
             Craft &amp; Core Surfaces

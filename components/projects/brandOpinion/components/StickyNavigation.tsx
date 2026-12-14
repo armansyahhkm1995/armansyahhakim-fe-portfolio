@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
-  { id: "overview", label: "01 Verdict" },
+  { id: "overview", label: "01 Context" },
   { id: "friction", label: "02 Complication" },
-  { id: "mechanism", label: "03 Forks & Decisions" },
-  { id: "output", label: "04 Craft & Prototype" },
-  { id: "impact", label: "05 Proof & Reckoning" },
+  { id: "mitigation", label: "03 Mitigation" },
+  { id: "mechanism", label: "04 Forks & Decisions" },
+  { id: "output", label: "05 Craft & Prototype" },
+  { id: "impact", label: "06 Status" },
 ] as const;
 
 type NavSectionId = (typeof NAV_ITEMS)[number]["id"];
@@ -97,7 +98,7 @@ export default function StickyNavigation() {
           href="/"
           className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-primary)] transition-opacity hover:opacity-70"
         >
-          ← Portfolio
+          ← Brand Opinion
         </Link>
 
         <div className="hidden items-center gap-6 md:flex">

@@ -82,7 +82,7 @@ export default function SectionFriction() {
                 VTS Authoring Pipeline (&lt; 4 Hours)
               </span>
               <span className="font-mono text-[10px] text-emerald-500 uppercase font-bold">
-                Zero Code · 10x Velocity
+                Low Engineering Cost
               </span>
             </div>
 

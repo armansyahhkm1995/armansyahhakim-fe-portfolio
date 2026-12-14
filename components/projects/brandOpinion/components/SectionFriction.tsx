@@ -73,15 +73,6 @@ export default function SectionFriction() {
                   {item.problem}
                 </p>
               </div>
-
-              <div className="border-t border-[var(--cs-color-border)] pt-3">
-                <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--cs-color-accent)]">
-                  Design Response:
-                </span>
-                <p className="mt-1 font-sans text-xs font-medium text-[var(--cs-color-text-primary)]">
-                  {item.response}
-                </p>
-              </div>
             </motion.div>
           ))}
         </div>

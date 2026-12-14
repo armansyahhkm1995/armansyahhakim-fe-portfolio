@@ -170,7 +170,6 @@ export default function AnimatedEmsArchitecture({ onOpenTerm }: AnimatedEmsArchi
       <div className="flex flex-col gap-4 border-b border-[var(--cs-color-border)] pb-5 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col gap-1">
           <div className="flex items-center gap-2">
-            <span className="inline-block h-2 w-2 rounded-full bg-[var(--cs-color-accent)] animate-ping" />
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-[var(--cs-color-text-primary)]">
               System Architecture &amp; Hardware Topology Flow
             </span>
@@ -180,7 +179,7 @@ export default function AnimatedEmsArchitecture({ onOpenTerm }: AnimatedEmsArchi
           </p>
         </div>
 
-        {/* Play/Pause & Stage Selector */}
+        {/* Play/Pause Button */}
         <div className="flex items-center gap-3">
           <button
             type="button"
@@ -192,47 +191,11 @@ export default function AnimatedEmsArchitecture({ onOpenTerm }: AnimatedEmsArchi
           >
             <span>{isAutoPlaying ? "❚❚ Pause Auto Flow" : "▶ Resume Auto Flow"}</span>
           </button>
-          <span className="font-mono text-xs font-bold text-[var(--cs-color-accent)]">
-            Stage 0{activeStage.stage} / 0{STAGES.length}
-          </span>
         </div>
       </div>
 
-      {/* Stage Flow Indicator Pills */}
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
-        {STAGES.map((s, idx) => {
-          const isActive = idx === currentStageIndex;
-          return (
-            <button
-              key={s.stage}
-              type="button"
-              onClick={() => {
-                setCurrentStageIndex(idx);
-                setPinnedDeviceId(null);
-                setIsAutoPlaying(false);
-              }}
-              className={`flex flex-col gap-1 rounded-xl border p-2 text-left transition-all ${
-                isActive
-                  ? "border-[var(--cs-color-accent)] bg-[var(--cs-color-bg)] ring-1 ring-[var(--cs-color-accent)] shadow-xs"
-                  : "border-[var(--cs-color-border)] bg-[var(--cs-color-bg)]/40 hover:bg-[var(--cs-color-bg)] text-[var(--cs-color-text-muted)] hover:text-[var(--cs-color-text-primary)]"
-              }`}
-            >
-              <div className="flex items-center justify-between">
-                <span className={`font-mono text-[9px] font-bold ${isActive ? "text-[var(--cs-color-accent)]" : "text-[var(--cs-color-text-muted)]"}`}>
-                  STAGE 0{s.stage}
-                </span>
-                {isActive && <span className="h-1.5 w-1.5 rounded-full bg-[var(--cs-color-accent)] animate-pulse" />}
-              </div>
-              <span className="line-clamp-1 font-mono text-[10px] font-semibold text-[var(--cs-color-text-primary)]">
-                {s.title.split(":")[1]?.trim() || s.title}
-              </span>
-            </button>
-          );
-        })}
-      </div>
-
       {/* Main SVG Vector Schematic Canvas Container */}
-      <div className="relative overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-black/95 p-2 sm:p-4 shadow-inner">
+      <div className="relative rounded-xl border border-[var(--cs-color-border)] bg-black/95 p-2 sm:p-4 shadow-inner">
         {/* Schematic Canvas Header with Legend */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-stone-800 px-2 pb-2.5">
           <div className="flex items-center gap-3">
@@ -272,11 +235,14 @@ export default function AnimatedEmsArchitecture({ onOpenTerm }: AnimatedEmsArchi
           </div>
         </div>
 
-        {/* Responsive Vector Diagram */}
-        <div className="relative w-full overflow-x-auto py-3">
+        {/* Responsive Vector Diagram (Mobile Horizontal Scroll) */}
+        <p className="mt-2 font-mono text-[10px] text-stone-400 sm:hidden">
+          Swipe horizontally to inspect the full electrical &amp; Modbus schematic →
+        </p>
+        <div className="relative w-full overflow-x-auto overscroll-x-contain py-3 [scrollbar-color:#57534e_#1c1917] [scrollbar-width:thin]">
           <svg
             viewBox="0 0 1160 620"
-            className="w-full min-w-[900px] h-auto select-none"
+            className="h-auto w-full min-w-[900px] select-none"
             style={{ filter: "drop-shadow(0 2px 8px rgba(0,0,0,0.5))" }}
           >
             <defs>
@@ -1074,6 +1040,39 @@ export default function AnimatedEmsArchitecture({ onOpenTerm }: AnimatedEmsArchi
           <p className="font-[var(--cs-font-sans)] text-xs text-stone-300 leading-relaxed">
             {activeStage.description}
           </p>
+        </div>
+
+        {/* Stage Flow Indicator Pills (Directly below Active Flow Stage explanation) */}
+        <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+          {STAGES.map((s, idx) => {
+            const isActive = idx === currentStageIndex;
+            return (
+              <button
+                key={s.stage}
+                type="button"
+                onClick={() => {
+                  setCurrentStageIndex(idx);
+                  setPinnedDeviceId(null);
+                  setIsAutoPlaying(false);
+                }}
+                className={`flex flex-col gap-1 rounded-xl border p-2 text-left transition-all ${
+                  isActive
+                    ? "border-[var(--cs-color-accent)] bg-[var(--cs-color-bg)] ring-1 ring-[var(--cs-color-accent)] shadow-xs"
+                    : "border-stone-800 bg-stone-900/60 hover:bg-stone-900 text-stone-400 hover:text-stone-200"
+                }`}
+              >
+                <div className="flex items-center justify-between">
+                  <span className={`font-mono text-[9px] font-bold ${isActive ? "text-[var(--cs-color-accent)]" : "text-stone-400"}`}>
+                    STAGE 0{s.stage}
+                  </span>
+                  {isActive && <span className="h-1.5 w-1.5 rounded-full bg-[var(--cs-color-accent)] animate-pulse" />}
+                </div>
+                <span className="line-clamp-1 font-mono text-[10px] font-semibold text-stone-100">
+                  {s.title.split(":")[1]?.trim() || s.title}
+                </span>
+              </button>
+            );
+          })}
         </div>
       </div>
     </div>

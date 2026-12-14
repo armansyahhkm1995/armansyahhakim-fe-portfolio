@@ -88,7 +88,7 @@ export default function SectionFriction() {
         {/* Section Headline */}
         <div className="flex flex-col gap-4">
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
-            Three engineering squads, diverse technical runtimes, zero shared source of truth.
+            Three teams at Falah—Web, Unity, and Content—were all heavily affected by this design system.
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
             When teams scale independently across web/mobile applications, Unity 3D/VR simulators, and marketing content, UI patterns fragment rapidly. Each team solved layout, color, and interaction problems in complete isolation.

@@ -47,7 +47,7 @@ export default function SectionMechanism() {
         <div className="flex flex-col items-start gap-2 border-b border-[var(--cs-color-border)] pb-6 sm:flex-row sm:items-center sm:justify-between sm:gap-0">
           <div className="flex items-center gap-3">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              03
+              04
             </span>
             <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
               Multi-Platform Token Architecture
@@ -58,7 +58,7 @@ export default function SectionMechanism() {
         {/* Section Headline */}
         <div className="flex flex-col gap-4">
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
-            A single mathematical source of truth compiling to both HTML DOM and Unity 3D World Space.
+            How we built the style guide and three-tier token structure
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
             Instead of maintaining separate style guides that drifted apart immediately, we structured tokens into a three-tier hierarchy that compiles automatically into platform-native code for both web and game engines.

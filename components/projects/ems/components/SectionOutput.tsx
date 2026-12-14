@@ -122,7 +122,7 @@ export default function SectionOutput() {
         <div className="mb-12 flex flex-col items-start gap-2 border-b border-[var(--cs-color-border)] pb-6 sm:flex-row sm:items-center sm:justify-between sm:gap-0">
           <div className="flex items-center gap-3">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              04
+              05
             </span>
             <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
               The Production Interface Suite
@@ -133,7 +133,7 @@ export default function SectionOutput() {
         {/* Section Headline */}
         <div className="mb-14 flex flex-col gap-4">
           <h2 className="max-w-[680px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            From industrial telemetry to operational clarity: Five purpose-built interfaces.
+            EMS Dashboard: 5 Main Purposes
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
             Every interface in the EMS was engineered with rigorous consideration for physical hardware realities, high information density, and fail-safe interaction design.

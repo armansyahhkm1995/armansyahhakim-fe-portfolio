@@ -67,47 +67,22 @@ export default function SectionImpact() {
         <div className="mb-12 flex flex-col items-start gap-2 border-b border-[var(--cs-color-border)] pb-6 sm:flex-row sm:items-center sm:justify-between sm:gap-0">
           <div className="flex items-center gap-3">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              05
+              06
             </span>
             <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
-              Impact &amp; Retrospective
+              Status &amp; Retrospective
             </span>
           </div>
         </div>
 
         {/* Section Headline */}
-        <div className="mb-14 flex flex-col gap-4">
-          <h2 className="max-w-[680px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            The system precedes the screen. Industrial design is disciplined engineering.
+        <div className="mb-12 flex flex-col gap-4">
+          <h2 className="max-w-[720px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
+            Still in development: Waiting for the wind tunnel hardware to go live
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
-            Designing enterprise industrial software requires checking pure aesthetic hubris at the door. You cannot build a dependable monitoring cockpit without mapping physical wiring diagrams and respecting the laws of electrical networks.
+            The software side of EMS has already been handed off, but there are no measured production impact numbers yet. The physical wind tunnel that will serve as the wind-power generator is still under construction (December 2026 through March 2027), so live operational data will only start coming in once the hardware is fully installed and running.
           </p>
-        </div>
-
-        {/* Quantified Outcomes */}
-        <div className="mb-12 grid grid-cols-1 gap-6 sm:mb-16 sm:grid-cols-3">
-          {IMPACT_METRICS.map((metric) => (
-            <motion.div
-              key={metric.label}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={REVEAL_VARIANTS}
-              transition={{ duration: 0.6 }}
-              className="flex flex-col gap-2 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8"
-            >
-              <span className="font-mono text-3xl font-bold text-[var(--cs-color-text-primary)] sm:text-4xl">
-                {metric.value}
-              </span>
-              <span className="font-mono text-xs font-semibold uppercase text-[var(--cs-color-text-secondary)]">
-                {metric.label}
-              </span>
-              <p className="font-[var(--cs-font-sans)] text-xs leading-relaxed text-[var(--cs-color-text-muted)]">
-                {metric.detail}
-              </p>
-            </motion.div>
-          ))}
         </div>
 
         {/* Systems Learnings */}

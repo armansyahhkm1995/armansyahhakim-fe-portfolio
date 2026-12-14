@@ -1,41 +1,19 @@
 "use client";
 
-import { motion } from "motion/react";
 import Link from "next/link";
-
-const TARGET_SPECS = [
-  {
-    value: "< 3s",
-    label: "NFR Target · 7-Day Query Speed",
-    detail:
-      "PRD non-functional latency target for dashboard filtering and boolean search across a 7-day rolling crawl window.",
-  },
-  {
-    value: "3 Tiers",
-    label: "RBAC + Audit Compliance",
-    detail:
-      "Verified in the live prototype across Admin, Analyst, and Executive roles to meet UU PDP (UU No. 27/2022) & OWASP Top 10 controls.",
-  },
-  {
-    value: "2026 → 27",
-    label: "Phased Crawler Rollout",
-    detail:
-      "2026 scopes live Threads ingestion + sample multi-platform previews; 2027 unlocks X/Instagram APIs, clustering, and automated alerts.",
-  },
-] as const;
 
 const RECKONING = [
   {
     number: "01",
-    title: "Honest Evidence Position (Tier 0–1)",
+    title: "Client Proposal Stage (No Impact Metrics Yet)",
     description:
-      "This project is currently at PRD v0.1 & Interactive Prototype stage. No live production sentiment accuracy or crisis-response percentage is claimed—only verifiable RBAC behavior in the live remake.",
+      "This project is still in the client proposal stage, so there are no live production metrics or sentiment accuracy numbers yet. All interaction flows are demonstrated in the sanitized remake.",
   },
   {
     number: "02",
     title: "Open Risk: Labeled Ground Truth Dependency",
     description:
-      "Sentiment accuracy cannot be benchmarked without a human-labeled sample dataset from the client's communications team. I designed manual override logging specifically to close this loop once UAT begins.",
+      "Sentiment accuracy cannot be benchmarked without a human-labeled sample dataset from the client's communications team. I designed manual override logging specifically to close this loop once testing begins.",
   },
   {
     number: "03",
@@ -51,45 +29,27 @@ export default function SectionImpact() {
       <div className="mx-auto max-w-[1440px] px-6 md:px-8 lg:px-10">
         <div className="mb-12 flex items-center gap-3 border-b border-[var(--cs-color-border)] pb-6">
           <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-            05
+            06
           </span>
           <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
-            Proof, Targets &amp; Reckoning
+            Status &amp; Open Risks
           </span>
         </div>
 
-        <div className="mb-14 flex flex-col gap-4">
+        <div className="mb-12 flex flex-col gap-4">
           <h2 className="max-w-[760px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            Built to be interrogated—both by compliance officers and live reviewers.
+            Currently in client proposal stage—no live impact metrics yet
           </h2>
-        </div>
-
-        <div className="mb-12 grid grid-cols-1 gap-6 sm:grid-cols-3">
-          {TARGET_SPECS.map((item) => (
-            <motion.div
-              key={item.label}
-              initial={{ y: 20, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.5 }}
-              className="flex flex-col gap-2 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8"
-            >
-              <span className="font-mono text-3xl font-bold text-[var(--cs-color-text-primary)] sm:text-4xl">
-                {item.value}
-              </span>
-              <span className="font-mono text-xs font-semibold uppercase text-[var(--cs-color-text-secondary)]">
-                {item.label}
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-muted)]">
-                {item.detail}
-              </p>
-            </motion.div>
-          ))}
+          <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
+            Because Brand Opinion is still being proposed to the client, the system has not been
+            deployed into production yet. Measurable operational impact will be evaluated once
+            development, pilot crawling, and user testing with the communications team begin.
+          </p>
         </div>
 
         <div className="mb-12 flex flex-col gap-6 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 sm:p-8">
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-[var(--cs-color-text-primary)]">
-            Self-Awareness &amp; Open Risks
+            Project Status &amp; Open Risks
           </span>
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">

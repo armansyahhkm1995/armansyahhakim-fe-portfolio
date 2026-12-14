@@ -1057,17 +1057,17 @@ export default function AnimatedEmsArchitecture({ onOpenTerm }: AnimatedEmsArchi
                 }}
                 className={`flex flex-col gap-1 rounded-xl border p-2 text-left transition-all ${
                   isActive
-                    ? "border-[var(--cs-color-accent)] bg-[var(--cs-color-bg)] ring-1 ring-[var(--cs-color-accent)] shadow-xs"
+                    ? "border-[var(--cs-color-accent)] bg-stone-800 ring-1 ring-[var(--cs-color-accent)] shadow-xs"
                     : "border-stone-800 bg-stone-900/60 hover:bg-stone-900 text-stone-400 hover:text-stone-200"
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <span className={`font-mono text-[9px] font-bold ${isActive ? "text-[var(--cs-color-accent)]" : "text-stone-400"}`}>
+                  <span className={`font-mono text-[9px] font-bold ${isActive ? "text-amber-400" : "text-stone-400"}`}>
                     STAGE 0{s.stage}
                   </span>
-                  {isActive && <span className="h-1.5 w-1.5 rounded-full bg-[var(--cs-color-accent)] animate-pulse" />}
+                  {isActive && <span className="h-1.5 w-1.5 rounded-full bg-amber-400 animate-pulse" />}
                 </div>
-                <span className="line-clamp-1 font-mono text-[10px] font-semibold text-stone-100">
+                <span className={`line-clamp-1 font-mono text-[10px] font-semibold ${isActive ? "text-white" : "text-stone-200"}`}>
                   {s.title.split(":")[1]?.trim() || s.title}
                 </span>
               </button>

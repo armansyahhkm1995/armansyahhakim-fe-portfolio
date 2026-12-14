@@ -67,7 +67,7 @@ export default function SectionImpact() {
         <div className="flex w-full items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold text-[var(--cs-color-text-secondary)]">
-              05
+              06
             </span>
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
               Impact &amp; Systems Retrospective

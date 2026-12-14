@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
-  { id: "overview", label: "01 Overview" },
+  { id: "overview", label: "01 Context" },
   { id: "friction", label: "02 The Friction" },
-  { id: "mechanism", label: "03 Architecture" },
-  { id: "output", label: "04 Production UI" },
-  { id: "impact", label: "05 Impact" },
+  { id: "strategy", label: "03 Mitigation" },
+  { id: "mechanism", label: "04 Architecture" },
+  { id: "output", label: "05 Main Purposes" },
+  { id: "impact", label: "06 Status" },
 ] as const;
 
 type NavSectionId = (typeof NAV_ITEMS)[number]["id"];

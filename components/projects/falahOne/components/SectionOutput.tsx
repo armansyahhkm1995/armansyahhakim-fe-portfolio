@@ -256,7 +256,7 @@ export default function SectionOutput() {
         <div className="flex w-full items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold text-[var(--cs-color-text-secondary)]">
-              04
+              05
             </span>
             <span className="font-[var(--cs-font-sans)] text-sm font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
               Cross-Platform Component Library

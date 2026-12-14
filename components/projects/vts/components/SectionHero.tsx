@@ -95,10 +95,16 @@ export default function SectionHero() {
         </div>
 
         {/* Context Section */}
-        <div className="mt-12 flex flex-col gap-4 border-t border-[var(--cs-color-border)] pt-10">
-          <span className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-accent)]">
-            Context
-          </span>
+        <div className="mt-16 flex flex-col gap-6">
+          <div className="flex items-center gap-3">
+            <span className="font-[var(--cs-font-sans)] text-sm font-semibold text-[var(--cs-color-text-secondary)]">
+              01
+            </span>
+            <span className="font-[var(--cs-font-sans)] text-sm font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
+              Context
+            </span>
+          </div>
+          <div aria-hidden="true" className="h-px w-full bg-[var(--cs-color-border)]" />
           <div className="flex max-w-[840px] flex-col gap-4 font-[var(--cs-font-sans)] text-[clamp(0.9rem,1.1vw,1.05rem)] leading-[1.75] text-[var(--cs-color-text-secondary)]">
             <p>
               Our Unity level designers and 3D content artists lacked a middle tool between

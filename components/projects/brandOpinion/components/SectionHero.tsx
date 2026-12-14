@@ -89,10 +89,15 @@ export default function SectionHero() {
         </figure>
 
         {/* Context Section */}
-        <div className="mt-12 flex flex-col gap-4 border-t border-[var(--cs-color-border)] pt-10">
-          <span className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-accent)]">
-            Context
-          </span>
+        <div className="mt-16 flex flex-col gap-6">
+          <div className="flex items-center gap-3 border-b border-[var(--cs-color-border)] pb-6">
+            <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
+              01
+            </span>
+            <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
+              Context
+            </span>
+          </div>
           <div className="flex max-w-[840px] flex-col gap-4 font-[var(--cs-font-sans)] text-[clamp(0.9rem,1.1vw,1.05rem)] leading-[1.75] text-[var(--cs-color-text-secondary)]">
             <p>
               Broadcast outage complaints and public sentiment spikes on social media often went

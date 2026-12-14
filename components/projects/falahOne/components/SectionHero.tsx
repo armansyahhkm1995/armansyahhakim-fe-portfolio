@@ -41,9 +41,9 @@ export default function SectionHero() {
           {/* Description + metadata */}
           <div className="flex flex-col gap-6 md:gap-8">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
-              Investigating how one unified design language could work systematically across
-              Falah&apos;s software development, VR/AR simulations, and marketing content teams
-              without flattening operational needs.
+              At Falah, our Web, Unity 3D, and Content teams were all working with completely
+              different styles. Here is how I put together one shared design system that works for
+              all three teams without slowing them down.
             </p>
 
             <dl className="flex flex-wrap items-start gap-8 border-t border-[var(--cs-color-border)] pt-6 sm:gap-12 md:gap-16">

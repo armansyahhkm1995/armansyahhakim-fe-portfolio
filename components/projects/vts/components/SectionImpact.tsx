@@ -81,10 +81,10 @@ export default function SectionImpact() {
         {/* Section Headline */}
         <div className="flex flex-col gap-4">
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
-            VTS moved 3D simulation from complex engineering tickets into the hands of everyday users.
+            Giving level designers a quick way to test 3D models before opening Unity
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
-            By shifting from manual C# game development to an intuitive declarative authoring desktop suite, Falah Inovasi Teknologi democratized interactive 3D modeling for practitioners and non-technical teams.
+            Instead of waiting on custom C# code for every trial, our Unity and 3D teams can preview how a Blender model behaves in one place before bringing it into a live project.
           </p>
         </div>
 

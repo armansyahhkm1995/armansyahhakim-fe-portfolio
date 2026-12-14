@@ -60,10 +60,10 @@ export default function SectionFriction() {
         {/* Section Headline */}
         <div className="mb-14 flex flex-col gap-4">
           <h2 className="max-w-[680px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            Managing megawatts is not like managing SaaS. Every screen action commands physical high-voltage relays.
+            Controlling building electricity is very different from a normal web app because every button connects to real hardware.
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
-            Before digital intervention, energy operations relied on manual meter logs and physical site walkthroughs. A modern industrial EMS must bridge physical electrical hardware and human cognitive limitations without introducing operational risk.
+            Before this project, checking power usage meant manual site walkthroughs and paper logs. Designing a screen for real electrical relays meant we had to account for physical delays and wiring limits so nobody triggers a switch by mistake.
           </p>
         </div>
 

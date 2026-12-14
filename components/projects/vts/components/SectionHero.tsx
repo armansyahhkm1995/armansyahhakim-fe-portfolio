@@ -74,9 +74,10 @@ export default function SectionHero() {
           {/* Description + metadata (repositioned below paragraph) */}
           <div className="flex flex-col gap-6">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
-              Democratizing interactive 3D model interaction: Turning complex Unity game engine
-              engineering into an intuitive visual scenario builder so anyone can test, author,
-              and interact with 3D models using script templates without writing code.
+              Testing 3D models in Unity usually meant asking a Unity developer to write C# scripts
+              just to see basic interactions work. I designed VTS as a simple desktop tool where
+              anyone on our team can load a 3D model and preview standard interactions using
+              ready-made script templates without writing code.
             </p>
 
             <dl className="grid shrink-0 grid-cols-2 gap-x-8 gap-y-4 border-t border-[var(--cs-color-border)] pt-6 sm:grid-cols-4 lg:gap-12">

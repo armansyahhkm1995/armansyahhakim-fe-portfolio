@@ -47,11 +47,10 @@ export default function SectionHero() {
 
           <div className="flex flex-col gap-8">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
-              Originally scoped for a national public broadcaster under strict NDA, this platform
-              turns scattered social media complaints into centralized reputation intelligence. I
-              sanitized and rebuilt the product as <strong>Brand Opinion</strong>—demonstrating
-              3-tier RBAC, boolean query validation, and human-in-the-loop Indonesian sentiment
-              correction in a live interactive prototype.
+              This project started as a social media listening tool for a government broadcaster to
+              track public complaints and brand sentiment in one place. Because the original work
+              is under NDA, I rebuilt the concept under a neutral name, Brand Opinion, to show how
+              role permissions, boolean query testing, and manual sentiment correction work together.
             </p>
 
             <dl className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 sm:gap-8 lg:gap-10">

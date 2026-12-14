@@ -81,10 +81,10 @@ export default function SectionImpact() {
         {/* Section Headline */}
         <div className="flex flex-col gap-4">
           <h2 className="font-[var(--cs-font-sans)] text-3xl font-normal leading-tight text-[var(--cs-color-text-primary)] sm:text-4xl lg:text-5xl">
-            A design system succeeds when squads stop debating pixels and start shipping outcomes.
+            What changed once all three teams shared one design system
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-base font-normal leading-relaxed text-[var(--cs-color-text-secondary)] sm:text-lg">
-            By shifting from ad-hoc component recreation to an automated multi-platform token pipeline, Falah Inovasi Teknologi transformed cross-team delivery from a source of friction into a competitive velocity multiplier.
+            Instead of rebuilding components from zero on every project, our UI/UX, Frontend, Unity, and Content teams now work from the same baseline—cutting concept setup down from 3–4 weeks to around 1–2 weeks.
           </p>
         </div>
 

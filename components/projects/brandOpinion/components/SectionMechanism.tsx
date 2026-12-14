@@ -42,7 +42,7 @@ export default function SectionMechanism() {
 
         <div className="mb-14 flex flex-col gap-4">
           <h2 className="max-w-[760px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            Three architectural forks where I traded convenience for data integrity and governance.
+            Three key design decisions and the trade-offs behind them
           </h2>
         </div>
 

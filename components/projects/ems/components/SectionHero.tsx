@@ -47,11 +47,10 @@ export default function SectionHero() {
           {/* Description + metadata */}
           <div className="flex flex-col gap-8">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
-              In industrial facilities and high-voltage campuses, engineering teams historically
-              relied on forensic utility bills and manual switchgear patrols. Working with an
-              8-person engineering squad, I led product and systems design to translate raw Modbus
-              telemetry, gateway MAC-address meter hierarchies, and asynchronous control handshakes
-              into operational agency.
+              In most industrial buildings, checking electricity usage still means walking from
+              panel to panel and waiting for monthly utility bills. I worked with an 8-person
+              engineering team to design a web dashboard where facility staff can monitor
+              room-by-room power usage and switch devices on or off safely from one place.
             </p>
 
             <dl className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4 sm:gap-8 lg:gap-10">

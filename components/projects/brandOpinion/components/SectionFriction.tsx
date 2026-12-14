@@ -44,7 +44,7 @@ export default function SectionFriction() {
 
         <div className="mb-14 flex flex-col gap-4">
           <h2 className="max-w-[760px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            Social listening in the public sector is a compliance and signal-to-noise problem, not just a chart problem.
+            Three practical problems we had to solve before designing any charts
           </h2>
           <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
             Before designing a single chart, three structural constraints shaped the entire

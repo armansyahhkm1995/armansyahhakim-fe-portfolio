@@ -50,18 +50,18 @@ export default function SectionImpact() {
         {/* Narrative Headline */}
         <div className="mb-14 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-16 lg:gap-20">
           <h2 className="max-w-[680px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            When farmers calculate the yield themselves, conversion is immediate.
+            Letting farmers inspect the crops in person worked better than any slide deck
           </h2>
 
           <div className="flex flex-col gap-4">
             <p className="font-sans text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
-              By replacing abstract claims with empirical observation, the field experience achieved
-              what months of promotional flyers could not. Farmers witnessed the tangible difference
-              in grain density and pest resistance under identical soil conditions.
+              Instead of asking farmers to trust promotional flyers, walking through the test plots
+              side by side gave everyone—both leadership and local farmers—a direct look at how the
+              crops actually grew in the same soil.
             </p>
             <p className="font-sans text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
-              This transformed Corteva from an unfamiliar multinational vendor into a trusted agronomy
-              partner in Karawang.
+              That hands-on walkthrough helped turn an unfamiliar corporate brand into a real
+              conversation on the ground in Karawang.
             </p>
           </div>
         </div>

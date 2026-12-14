@@ -34,18 +34,19 @@ export default function SectionImpact() {
         {/* Narrative Headline */}
         <div className="mb-14 grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-16 lg:gap-20">
           <h2 className="max-w-[680px] font-serif text-[clamp(1.75rem,3.2vw,2.75rem)] font-normal leading-[1.2] tracking-[-0.02em] text-[var(--cs-color-text-primary)]">
-            Designing for vulnerability is the ultimate test of product design rigor.
+            What I learned from designing for people in a stressful transition
           </h2>
 
           <div className="flex flex-col gap-4">
             <p className="font-sans text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
-              The AMASE redesign demonstrated that user experience in social support systems cannot
-              rely on standard commercial patterns. It requires deep empathy with trauma, rigorous
-              simplification of complex state machinery, and unwavering respect for user autonomy.
+              Redesigning AMASE taught me that normal consumer app patterns do not work when users
+              are anxious or overwhelmed. Keeping the flow calm, cutting 18 confusing categories
+              down to 3 clear paths, and respecting user privacy mattered far more than adding extra
+              features.
             </p>
             <p className="font-sans text-[clamp(0.875rem,1.1vw,1rem)] leading-[1.7] text-[var(--cs-color-text-secondary)]">
-              By structuring clear, stigma-free pathways, the redesigned platform provides
-              ex-offenders with a reliable compass during their most precarious life transition.
+              By structuring clear, stigma-free steps, the handoff design gives ex-offenders a
+              simpler starting point during their transition back into daily life.
             </p>
           </div>
         </div>

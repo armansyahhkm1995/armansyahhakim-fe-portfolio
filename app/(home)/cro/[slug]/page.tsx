@@ -72,22 +72,19 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
                 <span>Live Site (Before) ↗</span>
               </a>
               <a
-                href={project.redesignRepoUrl}
+                href={project.redesignLiveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-border px-4 py-2 font-mono text-xs tracking-[0.12em] text-foreground uppercase transition-colors hover:bg-secondary"
               >
-                <span>Redesign Repo ↗</span>
+                <span>Live Redesign (After) ↗</span>
               </a>
             </div>
           </div>
 
           {/* Case Study Header */}
           <header className="mb-14 border-b border-border pb-12">
-            <span className="font-mono text-[0.7rem] tracking-[0.28em] text-[var(--home-accent)] uppercase">
-              {project.sector} · {project.dateLabel}
-            </span>
-            <h1 className="font-display mt-4 max-w-4xl text-4xl leading-[1.06] sm:text-5xl lg:text-6xl">
+            <h1 className="font-display max-w-4xl text-4xl leading-[1.06] sm:text-5xl lg:text-6xl">
               {project.client}: {project.title}
             </h1>
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
@@ -145,13 +142,14 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
                 </div>
 
                 <div className="bg-[var(--home-paper)] p-3 sm:p-6">
-                  <div className="relative aspect-[1800/1060] w-full overflow-hidden rounded-xl border border-border">
+                  <div className="overflow-hidden rounded-xl border border-border">
                     <Image
                       src={slide.image}
                       alt={slide.alt}
-                      fill
+                      width={1500}
+                      height={2200}
                       sizes="(max-width: 1200px) 100vw, 1300px"
-                      className="object-contain"
+                      className="h-auto w-full"
                     />
                   </div>
                 </div>

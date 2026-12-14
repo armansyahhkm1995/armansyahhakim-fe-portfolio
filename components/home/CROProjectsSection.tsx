@@ -117,12 +117,7 @@ export function CroProjectCard({
 
         <div className="flex flex-1 flex-col justify-between gap-5 p-6">
           <div>
-            <div className="flex items-center justify-between gap-2 font-mono text-[0.68rem] tracking-[0.18em] text-muted-foreground uppercase">
-              <span>{project.sector}</span>
-              <span>{project.dateLabel}</span>
-            </div>
-
-            <h3 className="font-display mt-3 text-2xl leading-[1.15] text-foreground">
+            <h3 className="font-display text-2xl leading-[1.15] text-foreground">
               {project.client}
             </h3>
 

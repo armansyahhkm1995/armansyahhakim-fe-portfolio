@@ -86,57 +86,29 @@ export default function SectionHero() {
           </figcaption>
         </figure>
 
-        {/* Verdict & Handoff Status (Answer-First) */}
-        <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-2">
+        {/* Context Section */}
+        <div className="mt-16 flex flex-col gap-6">
+          <div className="flex items-center gap-3 border-b border-[var(--cs-color-border)] pb-6">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              VERDICT &amp; HANDOFF STATUS
+              01
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-              STATUS: SINGLE-PHASE HANDOFF TO SINGAPORE PUBLIC SECTOR (NO POST-LAUNCH ANALYTICS)
+            <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
+              Context
             </span>
           </div>
-
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                The User Barrier
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Vulnerable ex-offenders overwhelmed by stigma, technical literacy hurdles, and complex
-                social service bureaucracy.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                The Legacy Problem
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                A dense 18-category directory listing that forced distressed users to guess agency names
-                and eligibility criteria without guidance.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                My Key Decisions
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Separated personalized Home guidance from open Explore directories, added dedicated
-                helpline triage, and elevated peer-to-peer mentoring.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                Delivery &amp; Evidence Scope
-              </span>
-              <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Completed and handed off directly to Singapore public-sector stakeholders. Direct
-                inmate/caseworker interviews and post-release metrics were outside project access.
-              </p>
-            </div>
+          <div className="flex max-w-[840px] flex-col gap-4 font-[var(--cs-font-sans)] text-[clamp(0.9rem,1.1vw,1.05rem)] leading-[1.75] text-[var(--cs-color-text-secondary)]">
+            <p>
+              Ex-offenders leaving prison in Singapore often face stigma, low technical literacy,
+              and a maze of 18 government and community categories inside the legacy ACTS directory.
+              Instead of guiding people to the right next step, the old interface forced them to
+              guess which agency they qualified for.
+            </p>
+            <p>
+              I led the UX/UI redesign to separate personalized home guidance from open directory
+              browsing, add a dedicated helpline path, and highlight peer-to-peer mentoring. This
+              was a single-phase handoff directly to Singapore public-sector stakeholders—we did not
+              have access to direct inmate or caseworker interviews or post-launch analytics.
+            </p>
           </div>
         </div>
       </div>

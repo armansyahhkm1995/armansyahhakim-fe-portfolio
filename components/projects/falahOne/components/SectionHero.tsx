@@ -60,9 +60,11 @@ export default function SectionHero() {
             </dl>
           </div>
         </div>
+      </div>
 
-        {/* Context Section */}
-        <div className="mt-16 flex flex-col gap-6">
+      {/* Context Section (Aligned with max-w-[var(--cs-content-max-width)] sections below) */}
+      <div className="p-4 sm:p-8 md:pt-16">
+        <div className="mx-auto flex w-full max-w-[var(--cs-content-max-width)] flex-col gap-6">
           <div className="flex items-center gap-3 border-b border-[var(--cs-color-border)] pb-6">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
               01

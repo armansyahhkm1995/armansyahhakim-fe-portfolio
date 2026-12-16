@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
-  { id: "overview", label: "01 Overview" },
+  { id: "overview", label: "01 Context" },
   { id: "friction", label: "02 The Friction" },
   { id: "mechanism", label: "03 The Mechanism" },
   { id: "evidence", label: "04 Evidence" },

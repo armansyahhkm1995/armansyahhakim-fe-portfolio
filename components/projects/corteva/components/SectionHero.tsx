@@ -94,57 +94,28 @@ export default function SectionHero() {
           </figcaption>
         </figure>
 
-        {/* Verdict & Field System (Answer-First) */}
-        <div className="mt-12 rounded-2xl border border-[var(--cs-color-border)] bg-[var(--cs-color-bg-secondary)] p-6 md:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-2">
+        {/* Context Section */}
+        <div className="mt-16 flex flex-col gap-6">
+          <div className="flex items-center gap-3 border-b border-[var(--cs-color-border)] pb-6">
             <span className="font-mono text-xs font-semibold text-[var(--cs-color-accent)]">
-              VERDICT &amp; ON-SITE FIELD SYSTEM (MARCH 18, 2019)
+              01
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-              PURELY PHYSICAL EXPERIENTIAL DESIGN · 4 VALIDATED COMMUNITY TOUCHPOINTS
+            <span className="font-sans text-xs font-semibold uppercase tracking-wider text-[var(--cs-color-text-secondary)]">
+              Context
             </span>
           </div>
-
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                The Core Challenge
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Deep-rooted farmer skepticism toward hybrid seeds. Seminar slides failed to build trust
-                where a single crop failure risks family livelihood.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                The Spatial Shift
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Moved presentations directly onto active Karawang rice paddies via H2H plot comparisons
-                (Corteva Program vs. Farmer Practice), letting leadership and farmers inspect crops together.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                Community Touchpoints
-              </span>
-              <p className="font-sans text-xs leading-relaxed text-[var(--cs-color-text-secondary)]">
-                Designed dedicated field tents, wayfinding signage, and engagement booths for 4 local
-                programs: PRISMA, Little Farmers, Ibu Hebat, and Sahabat.
-              </p>
-            </div>
-
-            <div className="flex flex-col gap-1.5">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--cs-color-text-muted)]">
-                Observed Outcome
-              </span>
-              <p className="font-sans text-xs leading-relaxed font-medium text-[var(--cs-color-text-primary)]">
-                Sparked live dialogue between visiting executives, agronomists, and local residents directly
-                in the paddy fields—grounded in physical observation rather than slide decks.
-              </p>
-            </div>
+          <div className="flex max-w-[840px] flex-col gap-4 font-[var(--cs-font-sans)] text-[clamp(0.9rem,1.1vw,1.05rem)] leading-[1.75] text-[var(--cs-color-text-secondary)]">
+            <p>
+              This was a purely physical experiential project in Karawang on March 18, 2019. Farmers
+              were skeptical of hybrid seeds because a single failed harvest risks their family
+              livelihood, and indoor seminar slides did nothing to build trust.
+            </p>
+            <p>
+              Instead of keeping leadership and farmers in a hotel ballroom, we moved the
+              presentation directly onto active rice paddies with side-by-side comparison plots
+              (Corteva Program vs. Farmer Practice) and set up dedicated tents and wayfinding for
+              four local community programs: PRISMA, Little Farmers, Ibu Hebat, and Sahabat.
+            </p>
           </div>
         </div>
       </div>

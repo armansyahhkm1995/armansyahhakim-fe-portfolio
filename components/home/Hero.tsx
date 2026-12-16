@@ -18,7 +18,7 @@ export function Hero() {
       aria-labelledby="hero-heading"
       className="relative flex min-h-[calc(100svh-4rem)] flex-col justify-between px-6 pt-8 pb-12 md:px-12"
     >
-      <div className="flex flex-1 items-center py-16 lg:py-20">
+      <div className="mx-auto flex w-full max-w-350 flex-1 items-center py-16 lg:py-20">
         <div className="max-w-4xl">
           <h1
             id="hero-heading"
@@ -90,7 +90,7 @@ export function Hero() {
           duration: 1,
           delay: 1.1,
         }}
-        className="flex items-center justify-between text-[0.7rem] tracking-[0.28em] text-muted-foreground uppercase"
+        className="mx-auto flex w-full max-w-350 items-center justify-between text-[0.7rem] tracking-[0.28em] text-muted-foreground uppercase"
       >
         <span>Scroll to Explore</span>
         <span>↓</span>

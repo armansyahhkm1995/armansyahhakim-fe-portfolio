@@ -17,8 +17,8 @@ export function HeaderNav() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border bg-[var(--home-paper)]/90 backdrop-blur-md transition-colors">
-      <div className="flex h-16 w-full items-center justify-between px-6 md:px-12">
+    <header className="sticky top-0 z-50 w-full border-b border-border bg-[var(--home-paper)]/90 px-6 backdrop-blur-md transition-colors md:px-12">
+      <div className="mx-auto flex h-16 w-full max-w-350 items-center justify-between">
         {/* Identity */}
         <Link
           href="/"

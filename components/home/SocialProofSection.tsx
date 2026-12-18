@@ -14,6 +14,15 @@ interface Recommendation {
 
 const RECOMMENDATIONS: Recommendation[] = [
   {
+    name: "Annisa Yuliana Rahma Putri",
+    role: "System Analyst",
+    relationship: "Senior · Not Direct Manager",
+    date: "Dec 2026",
+    avatar: "/images/endorsements/annisa-yuliana-rahma-putri.webp",
+    quote:
+      "I had a great experience working with Arman as our Lead UI/UX. He is very solution-oriented and always brings a clear perspective to product design. Arman stood out for his structured approach, adaptability, and ability to learn new things quickly. As a lead, he guides the team well and is always ready to help find practical solutions. Beyond his technical and leadership strengths, he was always open to UI/UX discussions and generously shared new insights whether related to design or emerging tech trends, which greatly enriched our collaboration. I gladly recommend him to any team looking for a strong and reliable design lead.",
+  },
+  {
     name: "Pei-Syuan Jhang",
     role: "Librarian",
     relationship: "Cross-Company Partner · Infogito",
@@ -72,7 +81,7 @@ export function SocialProofSection() {
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {RECOMMENDATIONS.map((item, index) => (
             <Reveal key={item.name} delay={index * 0.08}>
               <blockquote className="flex h-full flex-col justify-between gap-6 border border-border p-6 md:p-8">

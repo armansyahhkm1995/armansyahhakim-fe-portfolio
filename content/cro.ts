@@ -108,6 +108,85 @@ export const croProjects: CroProject[] = [
       },
     ],
   },
+  {
+    slug: "catur-elang-perkasa",
+    index: "02",
+    client: "PT Catur Elang Perkasa",
+    sector: "EPC, Construction & O&M",
+    title: "Removing 5-Field Lead Gates, Broken Mobile Menus & Static Org-Chart Friction",
+    summary:
+      "An end-to-end CRO, UX, mobile, SEO, and GEO teardown of a 30-year Indonesian EPC contractor serving Pertamina, ExxonMobil, and Chevron—preserving original brand guidelines, hero photography, and sitemap while fixing high-friction lead gates, duplicate navbar scripts, uniform service links, and a typo-ridden static org chart.",
+    outcome:
+      "↳ Replaced 5-field WhatsApp/Compro gates with a Dual-Speed funnel, fixed mobile dual-jQuery navbar conflicts, rebuilt a typo-free Team Structure, and added dedicated project, career, and Medium-style blog pages.",
+    thumbnail: "/images/cro/cep-hero-thumb.png",
+    liveBeforeUrl: "https://caturelang.com/",
+    redesignLiveUrl: "https://caturelang.vercel.app/",
+    role: "Lead Product Designer",
+    teardowns: [
+      {
+        id: "hero-nav",
+        eyebrow: "01 · Above-the-Fold, Mobile Nav & SEO",
+        title: "Auto-Carousel, Missing H1 & Duplicate Mobile Navbar Bugs",
+        image: "/images/cro/cep-teardown-01-hero.png",
+        alt: "Stacked Before vs After CRO teardown of PT Catur Elang Perkasa hero section, social proof, and mobile navigation",
+        rationale:
+          "Replaced an auto-rotating hero carousel with zero <h1> tag and delayed mobile hamburger menu (caused by duplicate id='navbar-collapse' and dual jQuery imports) with a clear static H1 value proposition, immediate client/ISO social proof, real DOM stats (no '+0'), a single sticky navbar with ID|EN pill toggle, and 100% image alt text.",
+      },
+      {
+        id: "services-architecture",
+        eyebrow: "02 · Service Architecture & Information Scent",
+        title: "Broken Uniform Project Links Across Service Pages",
+        image: "/images/cro/cep-teardown-02-services.png",
+        alt: "Stacked Before vs After CRO teardown of Catur Elang EPC service page and dedicated project case studies",
+        rationale:
+          "Previously, every project card on /services/epc/ linked to the same generic /experiences URL, breaking buyer expectation and information scent. Unified all four services (EPC, Construction, O&M, Investment) under one reusable ServiceDetailLayout where every project card routes into its own dedicated /projects/[slug] case study (Challenge → Solution → Deliverables → Outcomes).",
+      },
+      {
+        id: "team-structure-trust",
+        eyebrow: "03 · Enterprise Trust & E-E-A-T",
+        title: "Static Org Chart Image With Typos vs. Responsive Leadership Structure",
+        image: "/images/cro/cep-teardown-03-team.png",
+        alt: "Stacked Before vs After CRO teardown of PT Catur Elang Perkasa Team Structure showing original static image with typos vs responsive HTML org chart",
+        rationale:
+          "Elevated Team Structure to a P0 trust issue: the live page relied on a static landscape image with visible typos ('Advisoory', 'Finannce', 'BOARD OF DIRECTOR'), generic silhouettes instead of Board of Directors profiles, unreadable text on 375px mobile, and an outdated April 2026 stamp despite an October 2026 restructuring. Replaced it with BOD Leadership Cards and a typo-free, privacy-safe HTML/CSS org chart readable by mobile users and search engines.",
+      },
+      {
+        id: "contact-dual-speed",
+        eyebrow: "04 · Lead Capture & Dual-Speed Contact Funnel",
+        title: "5-Field WhatsApp Gate vs. Unified Contact Us & Instant WhatsApp",
+        image: "/images/cro/cep-teardown-04-contact.png",
+        alt: "Stacked Before vs After CRO teardown of Catur Elang contact page with dynamic topic pre-fill and equal-height corporate contact card",
+        rationale:
+          "Separated contact intent into a true Dual-Speed Funnel: the floating WhatsApp button opens pre-filled chats in 1 tap (zero 5-field gate), while Contact Us handles formal inquiries with an explicit corporate email, 1-day response SLA, and equal-height layout. Company Profile requests merge cleanly into /contact-us?topic=company-profile so CRM tracking stays intact without creating a confusing third contact flow.",
+      },
+    ],
+    keyFixes: [
+      {
+        area: "Hero, Stats & Mobile Navigation",
+        beforeIssue: "Auto-carousel without <h1>, stats rendered '+0' in DOM, 56/64 images lacked alt text, and duplicate navbar-collapse + dual jQuery broke mobile menus.",
+        afterSolution: "Static H1 hero with dual CTAs, real HTML stats (30+, 40+, 4, Zero), single sticky navbar with ID|EN pill toggle, and always-visible mobile menu.",
+        rationale: "Improves 5-second clarity, restores mobile usability from scrollY=0, and makes core credentials readable by search & AI engines.",
+      },
+      {
+        area: "Services, Projects & Careers Journey",
+        beforeIssue: "All service project cards pointed to /experiences; Careers 'Take the Next Step' exited straight to an inconsistent LinkedIn URL.",
+        afterSolution: "Unified ServiceDetailLayout linking to dedicated /projects/[slug] pages, plus an internal job board with JobStreet/Glints-style /careers/[id] application pages.",
+        rationale: "Preserves information scent for procurement due diligence and keeps talent applicants inside the corporate funnel.",
+      },
+      {
+        area: "Team Structure & Brand Trust (P0)",
+        beforeIssue: "Static org chart image contained typos ('Advisoory', 'Finannce'), silhouette icons, unreadable mobile text, and outdated April 2026 date.",
+        afterSolution: "Board of Directors leadership cards + responsive, typo-free HTML/CSS functional org chart updated to October 2026.",
+        rationale: "Matches national EPC credibility expectations during enterprise tender background checks.",
+      },
+      {
+        area: "Dual-Speed Lead Capture & Content Authority",
+        beforeIssue: "5-field gate blocked WhatsApp chats, no visible corporate email, separate Compro form gate, and off-topic blog posts diluted EPC authority.",
+        afterSolution: "Direct 1-tap WhatsApp FAB, unified Contact Us with ?topic=company-profile pre-fill, exact WBS form fields, and Medium-style curated EPC blog pages.",
+        rationale: "Maximizes high-intent CRM capture while eliminating drop-off friction for quick B2B mobile inquiries.",
+      },
+    ],
+  },
 ];
 
 export function getCroProjectBySlug(slug: string): CroProject | undefined {

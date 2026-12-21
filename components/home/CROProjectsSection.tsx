@@ -72,12 +72,8 @@ export function CROProjectsSection() {
           </Link>
         </motion.div>
 
-        {/* Grid (capped at 5 on Home; 2 columns when only 2 items for balanced layout) */}
-        <div
-          className={`grid grid-cols-1 gap-8 md:grid-cols-2 ${
-            visibleProjects.length <= 2 ? "" : "lg:grid-cols-3"
-          }`}
-        >
+        {/* Grid (capped at 5 on Home) */}
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {visibleProjects.map((project, idx) => (
             <CroProjectCard key={project.slug} project={project} index={idx} />
           ))}
@@ -131,10 +127,7 @@ export function CroProjectCard({
           </div>
 
           <div className="border-t border-border pt-4">
-            <p className="font-mono text-xs text-foreground/80">
-              {project.outcome}
-            </p>
-            <span className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs tracking-[0.12em] text-[var(--home-accent)] uppercase">
+            <span className="inline-flex items-center gap-1.5 font-mono text-xs tracking-[0.12em] text-[var(--home-accent)] uppercase">
               <span>View Teardown</span>
               <span
                 className="transition-transform duration-300 group-hover:translate-x-1"

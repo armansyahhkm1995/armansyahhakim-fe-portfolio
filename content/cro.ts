@@ -15,6 +15,7 @@ export interface CroProject {
   title: string;
   summary: string;
   outcome: string;
+  outcomes?: string[];
   thumbnail: string;
   liveBeforeUrl: string;
   redesignLiveUrl: string;
@@ -34,11 +35,17 @@ export const croProjects: CroProject[] = [
     index: "01",
     client: "PT Sadara Teknologi Indonesia",
     sector: "",
-    title: "Fixing Dead-End B2B Funnels & Unstructured Proof Without Losing Brand Identity",
+    title: "Lead-Ready B2B Redesign for an Industrial Technology & ESG Consulting Firm",
     summary:
       "A full CRO, UX, SEO, and GEO teardown of a South Jakarta industrial engineering and consulting firm—replacing mailto: friction, broken service cards, empty solution stubs, and a failing Google Maps embed with a unified dynamic consultation flow.",
     outcome:
       "↳ Eliminated 3 empty stub pages, broken # CTAs, and API map errors while introducing dynamic ?service= brief pre-fill.",
+    outcomes: [
+      "Eliminated 3 empty stub pages and broken href='#' CTAs across service cards.",
+      "Replaced desktop-only mailto: button with a unified dynamic ?service= consultation brief.",
+      "Upgraded a 1-line Rongkong geothermal caption into a structured 4-part Field Case Study with 9-photo lightbox.",
+      "Fixed a failing Google Maps API embed (wrong country) with an accurate South Quarter Jakarta map and 1-day response SLA.",
+    ],
     thumbnail: "/images/cro/sadara-hero-thumb.png",
     liveBeforeUrl: "https://sadarateknologi.com/",
     redesignLiveUrl: "https://sadara-five.vercel.app/",
@@ -113,11 +120,18 @@ export const croProjects: CroProject[] = [
     index: "02",
     client: "PT Catur Elang Perkasa",
     sector: "EPC, Construction & O&M",
-    title: "Removing 5-Field Lead Gates, Broken Mobile Menus & Static Org-Chart Friction",
+    title: "Conversion & Trust Redesign for a National EPC, Construction & O&M Contractor",
     summary:
       "An end-to-end CRO, UX, mobile, SEO, and GEO teardown of a 30-year Indonesian EPC contractor serving Pertamina, ExxonMobil, and Chevron—preserving original brand guidelines, hero photography, and sitemap while fixing high-friction lead gates, duplicate navbar scripts, uniform service links, and a typo-ridden static org chart.",
     outcome:
       "↳ Replaced 5-field WhatsApp/Compro gates with a Dual-Speed funnel, fixed mobile dual-jQuery navbar conflicts, rebuilt a typo-free Team Structure, and added dedicated project, career, and Medium-style blog pages.",
+    outcomes: [
+      "Replaced 5-field WhatsApp & Company Profile gates with a Dual-Speed funnel (1-tap WhatsApp FAB + unified Contact Us with ?topic=company-profile pre-fill).",
+      "Fixed duplicate id='navbar-collapse' & dual-jQuery conflicts so mobile navigation works smoothly from scrollY=0.",
+      "Rebuilt Team Structure with Board of Directors cards & a typo-free responsive HTML/CSS org chart updated to October 2026.",
+      "Replaced uniform /experiences links with dedicated /projects/[slug] case studies, internal /careers/[id] job application pages, and Medium-style curated blog articles.",
+      "Fixed missing homepage <h1>, '+0' DOM counters, 56/64 empty alt attributes, and sitemap duplicates for SEO/AEO/GEO readiness.",
+    ],
     thumbnail: "/images/cro/cep-hero-thumb.png",
     liveBeforeUrl: "https://caturelang.com/",
     redesignLiveUrl: "https://caturelang.vercel.app/",

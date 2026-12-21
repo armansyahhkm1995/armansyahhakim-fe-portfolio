@@ -91,7 +91,7 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
               {project.summary}
             </p>
 
-            <div className="mt-8 grid grid-cols-1 gap-6 border-t border-border pt-6 sm:grid-cols-3">
+            <div className="mt-8 space-y-6 border-t border-border pt-6">
               <div>
                 <span className="font-mono text-[0.68rem] tracking-[0.2em] text-muted-foreground uppercase">
                   Role
@@ -112,9 +112,17 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
                 <span className="font-mono text-[0.68rem] tracking-[0.2em] text-muted-foreground uppercase">
                   Key Outcome
                 </span>
-                <p className="mt-1 text-sm font-medium text-foreground">
-                  {project.outcome.replace("↳ ", "")}
-                </p>
+                {project.outcomes && project.outcomes.length > 0 ? (
+                  <ul className="mt-2 max-w-4xl list-disc space-y-1.5 pl-5 text-sm leading-relaxed font-medium text-foreground">
+                    {project.outcomes.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="mt-1 text-sm font-medium text-foreground">
+                    {project.outcome.replace("↳ ", "")}
+                  </p>
+                )}
               </div>
             </div>
           </header>

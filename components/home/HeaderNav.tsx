@@ -33,7 +33,7 @@ export function HeaderNav() {
         {/* Desktop Navigation Links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden items-center gap-8 md:flex"
+          className="hidden items-center gap-8 lg:flex"
         >
           {navLinks.map((link) => (
             <Link
@@ -68,7 +68,7 @@ export function HeaderNav() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="flex size-11 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-muted md:hidden"
+            className="flex size-11 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-muted lg:hidden"
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           >
@@ -83,7 +83,7 @@ export function HeaderNav() {
       {mobileMenuOpen && (
         <nav
           aria-label="Mobile navigation"
-          className="border-b border-border bg-[var(--home-paper)] px-6 py-6 md:hidden animate-in fade-in slide-in-from-top-2 duration-200"
+          className="border-b border-border bg-[var(--home-paper)] px-6 py-6 lg:hidden animate-in fade-in slide-in-from-top-2 duration-200"
         >
           <div className="flex flex-col gap-4">
             {navLinks.map((link) => (

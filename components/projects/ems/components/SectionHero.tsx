@@ -1,10 +1,8 @@
 "use client";
 
-import { motion } from "motion/react";
-
 const METADATA = [
   ["Role", "Lead Product Designer"],
-  ["Team", "8 Engineers (2 BE, 1 FE, 1 DevOps, 2 Infra) + Me"],
+  ["Team", "6 Engineers (2 BE, 1 FE, 1 DevOps, 2 Infra) + Me"],
   ["Scope", "IoT Telemetry · Grid Control · Scheduling · Spatial Modeling"],
   ["Status", "Software Handoff Complete · Wind Tunnel Install (Dec 2026–Mar 2027)"],
 ] as const;
@@ -25,20 +23,9 @@ export default function SectionHero() {
           {/* Header & Title */}
           <header className="flex flex-col gap-4">
             <h1 className="font-display text-[2.75rem] leading-[1.04] sm:text-[4.25rem] lg:text-[5.5rem] xl:text-[6.5rem]">
-              {lines.map((line, index) => (
-                <span key={line} className="block overflow-hidden pb-[0.15em] -mb-[0.15em]">
-                  <motion.span
-                    className="block"
-                    initial={{ y: "110%" }}
-                    animate={{ y: 0 }}
-                    transition={{
-                      duration: 1,
-                      delay: 0.15 + index * 0.1,
-                      ease: [0.16, 1, 0.3, 1],
-                    }}
-                  >
-                    {line}
-                  </motion.span>
+              {lines.map((line) => (
+                <span key={line} className="block pb-[0.2em] -mb-[0.2em]">
+                  <span className="block">{line}</span>
                 </span>
               ))}
             </h1>
@@ -48,7 +35,7 @@ export default function SectionHero() {
           <div className="flex flex-col gap-8">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
               In most industrial buildings, checking electricity usage still means walking from
-              panel to panel and waiting for monthly utility bills. I worked with an 8-person
+              panel to panel and waiting for monthly utility bills. I worked with a 6-engineer
               engineering team to design a web dashboard where facility staff can monitor
               room-by-room power usage and switch devices on or off safely from one place.
             </p>
@@ -99,7 +86,7 @@ export default function SectionHero() {
             <p>
               Facility engineers previously had no way to see intraday electricity usage or control
               electrical panels remotely—they had to rely on manual guard patrols and wait for
-              monthly utility bills to notice anomalies. Working in an 8-person team alongside
+              monthly utility bills to notice anomalies. Working in a 7-person team alongside
               backend, frontend, DevOps, and infrastructure engineers, I led the product and UX
               design for this energy management system.
             </p>

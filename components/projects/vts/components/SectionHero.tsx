@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "motion/react";
 
 const METADATA = [
   ["Role", "Lead Product & Systems Designer"],
@@ -52,20 +51,9 @@ export default function SectionHero() {
           {/* Header & Title */}
           <header className="flex flex-col gap-4">
             <h1 className="font-display text-[2.75rem] leading-[1.05] sm:text-[4.25rem] lg:text-[5.5rem] xl:text-[6.5rem]">
-              {lines.map((line, index) => (
-                <span key={line} className="block overflow-hidden pb-1 sm:pb-2">
-                  <motion.span
-                    className="block"
-                    initial={{ y: "110%" }}
-                    animate={{ y: 0 }}
-                    transition={{
-                      duration: 1.1,
-                      delay: 0.15 + index * 0.1,
-                      ease: [0.16, 1, 0.3, 1],
-                    }}
-                  >
-                    {line}
-                  </motion.span>
+              {lines.map((line) => (
+                <span key={line} className="block pb-[0.2em] -mb-[0.2em]">
+                  <span className="block">{line}</span>
                 </span>
               ))}
             </h1>

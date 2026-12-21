@@ -45,18 +45,19 @@ export async function generateMetadata({
     return {};
   }
 
-  const title = `${project.title} — Armansyah Hakim`;
+  // Root layout applies "%s — Armansyah Hakim" template to metadata.title
+  const ogTitle = `${project.title} — Armansyah Hakim`;
   const description = project.seoDescription ?? project.description;
 
   // Use project.ogImage from content config (SEO-001 fix)
   const ogImage = project.ogImage;
 
   return {
-    title,
+    title: project.title,
     description,
 
     openGraph: {
-      title,
+      title: ogTitle,
       description,
       type: "article",
       ...(ogImage && {
@@ -71,7 +72,7 @@ export async function generateMetadata({
 
     twitter: {
       card: "summary_large_image",
-      title,
+      title: ogTitle,
       description,
       ...(ogImage && {
         images: [encodeURI(ogImage)],

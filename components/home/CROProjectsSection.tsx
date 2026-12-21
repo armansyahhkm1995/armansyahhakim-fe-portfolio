@@ -72,8 +72,12 @@ export function CROProjectsSection() {
           </Link>
         </motion.div>
 
-        {/* Grid (capped at 5 on Home) */}
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        {/* Grid (capped at 5 on Home; 2 columns when only 2 items for balanced layout) */}
+        <div
+          className={`grid grid-cols-1 gap-8 md:grid-cols-2 ${
+            visibleProjects.length <= 2 ? "" : "lg:grid-cols-3"
+          }`}
+        >
           {visibleProjects.map((project, idx) => (
             <CroProjectCard key={project.slug} project={project} index={idx} />
           ))}

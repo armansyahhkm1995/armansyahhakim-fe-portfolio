@@ -45,7 +45,7 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
     <div className="min-h-screen flex flex-col">
       <HeaderNav />
 
-      <main className="flex-1 px-6 py-20 md:px-12 md:py-28">
+      <div className="flex-1 px-6 py-20 md:px-12 md:py-28">
         <div className="mx-auto w-full max-w-350">
           {/* Top Breadcrumb */}
           <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-border pb-6">
@@ -217,7 +217,7 @@ export default async function CroProjectDetailPage({ params }: PageProps) {
             </div>
           </section>
         </div>
-      </main>
+      </div>
 
       <FooterCTA />
     </div>

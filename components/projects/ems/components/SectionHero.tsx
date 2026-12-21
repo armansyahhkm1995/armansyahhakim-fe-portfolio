@@ -16,7 +16,7 @@ const lines = [
 
 export default function SectionHero() {
   return (
-    <section id="overview" className="pt-12 md:pt-20 lg:pt-24">
+    <section id="overview" className="pt-24 md:pt-20 lg:pt-24">
       {/* Hero content */}
       <div className="mx-auto max-w-[1440px] px-6 md:px-8 lg:px-10">
         <div className="flex flex-col gap-10 md:gap-12 lg:gap-16">
@@ -35,7 +35,7 @@ export default function SectionHero() {
           <div className="flex flex-col gap-8">
             <p className="max-w-[840px] font-[var(--cs-font-sans)] text-[clamp(1rem,1.5vw,1.375rem)] leading-[1.65] text-[var(--cs-color-text-secondary)]">
               In most industrial buildings, checking electricity usage still means walking from
-              panel to panel and waiting for monthly utility bills. I worked with a 6-engineer
+              panel to panel and waiting for monthly utility bills. I worked with a 6-person
               engineering team to design a web dashboard where facility staff can monitor
               room-by-room power usage and switch devices on or off safely from one place.
             </p>
@@ -60,6 +60,7 @@ export default function SectionHero() {
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--cs-color-border)] bg-black">
             <video preload="metadata"
               src="/videos/ems/ems_workflow_hero.mp4"
+              poster="/images/ems/EMS - Dashboard.webp"
               autoPlay
               loop
               muted

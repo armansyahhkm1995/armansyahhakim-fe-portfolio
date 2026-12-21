@@ -16,13 +16,13 @@ export function Hero() {
     <section
       id="hero"
       aria-labelledby="hero-heading"
-      className="relative flex min-h-[calc(100svh-4rem)] flex-col justify-between px-6 pt-8 pb-12 md:px-12"
+      className="relative flex min-h-[calc(100svh-4rem)] flex-col justify-between px-6 pt-4 pb-8 md:px-12"
     >
-      <div className="mx-auto flex w-full max-w-350 flex-1 items-center py-16 lg:py-20">
+      <div className="mx-auto flex w-full max-w-350 flex-1 items-center py-8 lg:py-10">
         <div className="max-w-4xl">
           <h1
             id="hero-heading"
-            className="font-display text-[2.75rem] leading-[1.04] sm:text-[4.25rem] lg:text-[5.5rem] xl:text-[6.5rem]"
+            className="font-display text-[2.75rem] leading-[1.02] sm:text-[4rem] lg:text-[4.75rem] xl:text-[5.5rem]"
           >
             {lines.map((line) => (
               <span
@@ -34,7 +34,7 @@ export function Hero() {
             ))}
           </h1>
 
-          <div className="mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <div className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             <p>
               Lead Product Designer specializing in complex SaaS &amp; OSINT dashboards, CRO,
               multi-platform design systems, and Unity 3D simulation software for defense and
@@ -50,7 +50,7 @@ export function Hero() {
               delay: 0.75,
               ease: [0.16, 1, 0.3, 1],
             }}
-            className="mt-10 flex flex-wrap items-center gap-4 sm:gap-6"
+            className="mt-8 flex flex-wrap items-center gap-4 sm:gap-6"
           >
             <a
               href="#transformations"

@@ -66,7 +66,7 @@ export default function SectionOutput() {
             >
               Brand Opinion Vercel deployment
             </a>{" "}
-            using the Admin, Analyst, or Executive credentials in Section 01.
+            using the Admin, Analyst, or Executive roles — request demo access in Section 01.
           </p>
         </div>
 

@@ -19,7 +19,7 @@ const lines = [
 
 export default function SectionHero() {
   return (
-    <section id="overview" className="pt-12 md:pt-20 lg:pt-24">
+    <section id="overview" className="pt-24 md:pt-20 lg:pt-24">
       <div className="mx-auto max-w-[1440px] px-6 md:px-8 lg:px-10">
         <div className="flex flex-col gap-10 md:gap-12 lg:gap-16">
           <header className="flex flex-col gap-4">

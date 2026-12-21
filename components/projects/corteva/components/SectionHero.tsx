@@ -19,18 +19,6 @@ export default function SectionHero() {
         <div className="flex flex-col gap-10 md:gap-12 lg:gap-16">
           {/* Header & Title */}
           <header className="flex flex-col gap-4">
-            <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--cs-color-accent)] md:text-xs">
-              <a
-                href="https://www.corteva.com/id"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition-opacity duration-200 hover:opacity-60 underline"
-              >
-                Corteva Agriscience™
-              </a>{" "}
-              · Karawang, Indonesia · Case Study
-            </p>
-
             <h1 className="font-display text-[2.75rem] leading-[1.04] sm:text-[4.25rem] lg:text-[5.75rem] xl:text-[6.75rem]">
               {lines.map((line) => (
                 <span key={line} className="block pb-[0.2em] -mb-[0.2em]">

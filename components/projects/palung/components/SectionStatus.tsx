@@ -13,7 +13,7 @@ const OPEN = [
 
 export default function SectionStatus() {
   return (
-    <Section id="status" index="05" label="Status" title="A prototype, and a list of things I do not know yet">
+    <Section id="status" index="06" label="Status" title="A prototype, and a list of things I do not know yet">
       <Prose>
         <p>
           Palung is a demo built for a proposal: a clickable browser prototype in plain HTML and Three.js.

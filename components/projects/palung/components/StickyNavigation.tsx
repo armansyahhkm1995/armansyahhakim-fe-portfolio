@@ -7,8 +7,9 @@ const NAV_ITEMS = [
   { id: "overview", label: "01 Overview" },
   { id: "problem", label: "02 Problem" },
   { id: "people", label: "03 People" },
-  { id: "decisions", label: "04 Decisions" },
-  { id: "status", label: "05 Status" },
+  { id: "screens", label: "04 Screens" },
+  { id: "decisions", label: "05 Decisions" },
+  { id: "status", label: "06 Status" },
 ] as const;
 
 type NavSectionId = (typeof NAV_ITEMS)[number]["id"];

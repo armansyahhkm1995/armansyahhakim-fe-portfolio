@@ -64,7 +64,7 @@ const DECISIONS = [
 
 export default function SectionDecisions() {
   return (
-    <Section id="decisions" index="04" label="Decisions" title="Five choices, and what each one cost">
+    <Section id="decisions" index="05" label="Decisions" title="Five choices, and what each one cost">
       <div className="flex flex-col gap-24">
         {DECISIONS.map((decision, i) => (
           <article key={decision.title} className="flex flex-col gap-8">

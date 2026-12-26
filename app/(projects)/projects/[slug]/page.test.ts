@@ -6,7 +6,7 @@ describe("project route smoke tests", () => {
   it("generates static params for all registered project slugs", async () => {
     const params = await generateStaticParams();
 
-    expect(params).toHaveLength(6);
+    expect(params).toHaveLength(7);
     expect(params).toEqual(
       expect.arrayContaining([
         { slug: "amase" },
@@ -15,6 +15,7 @@ describe("project route smoke tests", () => {
         { slug: "ems" },
         { slug: "falahOne" },
         { slug: "vts" },
+        { slug: "palung" },
       ]),
     );
   });

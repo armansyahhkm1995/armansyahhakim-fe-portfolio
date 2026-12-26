@@ -120,4 +120,16 @@ export const featuredProjects: PortfolioProject[] = [
     image:
       "/images/corteva/SectionHero - Corteva and farmer photo session.webp",
   },
+  {
+    slug: "palung",
+    index: "07",
+    title: "Palung",
+    description:
+      "A proposal concept for an ROV pilot training simulator, with a trainee cockpit, live instructor faults, and session replay.",
+    partner: "ROV Training Concept",
+    discipline: "Product Design",
+    domainTag: "Simulation • Subsea Training",
+    outcomeMetric: "Clickable prototype for practising high-risk subsea work without risking a real vehicle.",
+    image: "/images/palung/palung_hero.webp",
+  },
 ];

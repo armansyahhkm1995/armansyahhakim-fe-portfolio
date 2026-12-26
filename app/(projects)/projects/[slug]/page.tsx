@@ -7,6 +7,7 @@ import AmaseCaseStudy from "@/components/projects/amase/components/AmaseCaseStud
 import BrandOpinionCaseStudy from "@/components/projects/brandOpinion/components/BrandOpinionCaseStudy";
 import EMSCaseStudy from "@/components/projects/ems/components/EMSCaseStudy";
 import FalahOneCaseStudy from "@/components/projects/falahOne/components/FalahOneCaseStudy";
+import PalungCaseStudy from "@/components/projects/palung/components/PalungCaseStudy";
 import VTSCaseStudy from "@/components/projects/vts/components/VTSCaseStudy";
 
 // CODE-002: Registry pattern for case study selection
@@ -18,6 +19,7 @@ const caseStudyRegistry = {
   ems: EMSCaseStudy,
   falahOne: FalahOneCaseStudy,
   vts: VTSCaseStudy,
+  palung: PalungCaseStudy,
 } as const;
 
 type CaseStudySlug = keyof typeof caseStudyRegistry;
